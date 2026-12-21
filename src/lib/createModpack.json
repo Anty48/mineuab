@@ -1,7 +1,7 @@
 {
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "mods": [
     {
       "slug": "advanced-endium",
