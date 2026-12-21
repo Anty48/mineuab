@@ -37,6 +37,18 @@ export const WHITELIST_EMAIL = "mine.uab.suport@gmail.com";
 /** Descàrrega de l'app de Modrinth, amb la qual s'instal·la el modpack de MineUAB Create. */
 export const MODRINTH_APP_URL = "https://modrinth.com/app";
 
+/**
+ * Instal·lador i actualitzador de MineUAB Create, un fitxer per sistema (els fa
+ * MineUAB-Create/scripts/fes_actualitzador.py a dist/baixades/, sempre amb el mateix nom).
+ * Són a les releases de github.com/daagafr/mineuab-create (des del 21/12): «latest» és sempre l'última.
+ */
+export const CREATE_DOWNLOADS_BASE = "https://github.com/daagafr/mineuab-create/releases/latest/download/";
+export const CREATE_DOWNLOADS = {
+  windows: `${CREATE_DOWNLOADS_BASE}MineUAB-Create-Windows.exe`,
+  mac: `${CREATE_DOWNLOADS_BASE}MineUAB-Create-Mac.zip`,
+  linux: `${CREATE_DOWNLOADS_BASE}MineUAB-Create-Linux.sh`,
+} as const;
+
 export const DISCORD_URL = "https://discord.gg/CfXau5xy3U";
 export const YOUTUBE_URL = "https://www.youtube.com/@MineUAB";
 // Actualitzeu-los amb els comptes reals quan els tinguem.

@@ -2,7 +2,8 @@
 
 import Link from "@/i18n/LocaleLink";
 import { useLanguage } from "@/i18n/LanguageProvider";
-import { DISCORD_URL, MODRINTH_APP_URL } from "@/lib/links";
+import { CREATE_DOWNLOADS, DISCORD_URL, MODRINTH_APP_URL } from "@/lib/links";
+import { useEffect, useState } from "react";
 // La genera MineUAB-Create/scripts/fes_llista_web.py a partir de mods-lock.json.
 import modpack from "@/lib/createModpack.json";
 import SectionHeading from "@/components/SectionHeading";
@@ -19,7 +20,7 @@ interface Step {
   body: string;
   /** Ordres que es mostren sota el pas. */
   code?: readonly string[];
-  /** Botó al final del pas: "discord" o "modrinth" (la descàrrega de Modrinth App). */
+  /** Botó al final del pas: "discord", "modrinth" (la descàrrega de Modrinth App) o "baixades" (la fitxa). */
   cta?: { label: string; target: string };
 }
 
@@ -117,7 +118,12 @@ export default function CreateContent() {
                     </div>
                   )}
 
-                  {step.cta && (
+                  {step.cta && step.cta.target === "baixades" && (
+                    <a href="#baixades" className="btn-secondary mt-5">
+                      {step.cta.label}
+                    </a>
+                  )}
+                  {step.cta && step.cta.target !== "baixades" && (
                     <a
                       href={step.cta.target === "discord" ? DISCORD_URL : MODRINTH_APP_URL}
                       target="_blank"
@@ -323,16 +329,61 @@ function ModpackCard({ className = "" }: { className?: string }) {
         <p className="mt-4 text-sm leading-relaxed text-ink-600">{t("create.cardNote")}</p>
       </div>
 
-      <div className="p-5">
+      <Downloads />
+
+      <div className="px-5 pb-5">
         <a
           href={DISCORD_URL}
           target="_blank"
           rel="noopener noreferrer"
-          className="btn-primary w-full py-3 text-base"
+          className="btn-secondary w-full py-2.5"
         >
-          <DiscordIcon size={20} />
+          <DiscordIcon size={18} />
           {t("create.cardCta")}
         </a>
+      </div>
+    </div>
+  );
+}
+
+type Os = keyof typeof CREATE_DOWNLOADS;
+const OS_NAMES: Record<Os, string> = { windows: "Windows", mac: "Mac", linux: "Linux" };
+
+/** El sistema del visitant, per posar primer la seva baixada. Null si no se sap (mòbils, per exemple). */
+function detectOs(): Os | null {
+  const ua = navigator.userAgent;
+  if (/Android|iPhone|iPad|iPod/i.test(ua)) return null;
+  if (/Windows/i.test(ua)) return "windows";
+  if (/Mac OS X|Macintosh/i.test(ua)) return "mac";
+  if (/Linux|X11/i.test(ua)) return "linux";
+  return null;
+}
+
+/** Les tres baixades de l'instal·lador; la del sistema del visitant, gran i amb la nota de com obrir-lo. */
+function Downloads() {
+  const { t } = useLanguage();
+  const [os, setOs] = useState<Os | null>(null);
+  useEffect(() => setOs(detectOs()), []);
+  const others = (Object.keys(CREATE_DOWNLOADS) as Os[]).filter((o) => o !== os);
+
+  return (
+    <div id="baixades" className="scroll-mt-28 border-t-2 border-ink px-5 pb-4 pt-5">
+      <p className="field-label">{t("create.downloadTitle")}</p>
+      {os && (
+        <>
+          <a href={CREATE_DOWNLOADS[os]} className="btn-primary mt-3 w-full py-3 text-base" download>
+            {t("create.downloadFor", { os: OS_NAMES[os] })}
+          </a>
+          <p className="mt-2 text-xs leading-relaxed text-ink-600">{t(`create.downloadNotes.${os}`)}</p>
+          <p className="field-label mt-4">{t("create.downloadOther")}</p>
+        </>
+      )}
+      <div className={`mt-2 grid gap-2 ${others.length === 3 ? "grid-cols-3" : "grid-cols-2"}`}>
+        {others.map((o) => (
+          <a key={o} href={CREATE_DOWNLOADS[o]} className="btn-secondary py-2 text-sm" download>
+            {OS_NAMES[o]}
+          </a>
+        ))}
       </div>
     </div>
   );

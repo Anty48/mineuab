@@ -758,11 +758,11 @@ const ca = {
     points: [
       {
         title: "Un modpack amb tot",
-        body: "Tots els mods, la configuració i esquemes d'estacions i trens de Rodalies i Renfe, en un sol fitxer.",
+        body: "Tots els mods, la configuració i esquemes d'estacions i trens de Rodalies i Renfe, amb un instal·lador per a Windows, Mac i Linux.",
       },
       {
         title: "S'instal·la sol",
-        body: "L'obres amb l'app de Modrinth i ella s'encarrega de tot: Minecraft, NeoForge i tots els mods, a la versió que toca.",
+        body: "Baixes l'instal·lador, l'obres i l'app de Modrinth s'encarrega de la resta: Minecraft, NeoForge i tots els mods, a la versió que toca.",
       },
       {
         title: "El servidor ja hi és",
@@ -780,28 +780,41 @@ const ca = {
     loader: "NeoForge",
     modCount: "Mods",
     version: "Versió",
-    cardNote: "Ja porta el servidor afegit: no cal saber cap adreça.",
-    cardCta: "Demana'l al Discord",
+    cardNote: "Ja porta el servidor afegit: no cal saber cap adreça. El mateix programa també el posa al dia quan surt una versió nova, sense tocar el mapa ni els controls.",
+    cardCta: "Demana la whitelist al Discord",
+    downloadTitle: "Baixa l'instal·lador",
+    downloadFor: "Per a {os}",
+    downloadOther: "Altres sistemes",
+    downloadNotes: {
+      windows: "Si surt «Windows ha protegit l'ordinador», clica «Més informació» i «Executa igualment».",
+      mac: "Descomprimeix-lo i obre «MineUAB Create». La primera vegada, a Configuració del Sistema > Privadesa i seguretat, clica «Obre igualment».",
+      linux: "Obre'l amb un terminal: sh MineUAB-Create-Linux.sh",
+    },
     joinTitle: "Com entrar-hi",
-    joinSubtitle: "Quatre passos i ja hi ets. Els mods, l'app els descarrega sola.",
+    joinSubtitle: "Cinc passos i ja hi ets. Els mods es descarreguen sols.",
     steps: [
       {
-        title: "Demana'ns el modpack",
-        body: "Si vols jugar-hi, digues-nos-ho al Discord. Et contactarem per passar-te el modpack i afegir el teu nom de Minecraft a la whitelist.",
-        cta: { label: "Obrir Discord", target: "discord" },
-      },
-      {
         title: "Instal·la l'app de Modrinth",
-        body: "És gratuïta i funciona a Windows, Mac i Linux.",
+        body: "És gratuïta i funciona a Windows, Mac i Linux. Obre-la un cop abans de continuar.",
         cta: { label: "Descarregar Modrinth App", target: "modrinth" },
       },
       {
-        title: "Obre el modpack",
-        body: "Obre amb l'app de Modrinth el fitxer que t'hem passat (acaba en .mrpack). L'app instal·la sola Minecraft, NeoForge i tots els mods: només has d'esperar que acabi.",
+        title: "Baixa l'instal·lador",
+        body: "Tria el teu sistema: Windows, Mac o Linux. És un sol fitxer i ja porta tot el que necessita.",
+        cta: { label: "Anar a les baixades", target: "baixades" },
+      },
+      {
+        title: "Obre'l i clica «Instal·la»",
+        body: "S'obrirà Modrinth App amb el modpack: accepta i espera que acabi. Instal·la sola Minecraft, NeoForge i tots els mods.",
+      },
+      {
+        title: "Demana la whitelist",
+        body: "Digues-nos el teu nom de Minecraft al Discord i t'afegirem a la whitelist.",
+        cta: { label: "Obrir Discord", target: "discord" },
       },
       {
         title: "Entra al servidor",
-        body: "Inicia el modpack i ves a Multijugador: MineUAB Create ja és a la llista. El primer cop, crea el teu compte; les altres vegades, només cal iniciar sessió.",
+        body: "Inicia el modpack i ves a Multijugador: MineUAB Create ja és a la llista. El primer cop, crea el teu compte; les altres vegades, només cal iniciar sessió. Quan surti una versió nova, torna a obrir l'instal·lador: posa al dia el perfil sense tocar res teu.",
         code: ["/register <contrasenya> <contrasenya>", "/login <contrasenya>"],
       },
     ],
@@ -903,7 +916,7 @@ const ca = {
       },
     ],
     ctaTitle: "Vols jugar a MineUAB Create?",
-    ctaBody: "Digues-nos-ho al Discord i et passarem el modpack per entrar-hi.",
+    ctaBody: "Baixa l'instal·lador i demana'ns la whitelist al Discord.",
   },
   socials: {
     title: "Segueix-nos",
@@ -1736,11 +1749,11 @@ const es: Translations = {
     points: [
       {
         title: "Un modpack con todo",
-        body: "Todos los mods, la configuración y esquemas de estaciones y trenes de Rodalies y Renfe, en un solo archivo.",
+        body: "Todos los mods, la configuración y esquemas de estaciones y trenes de Rodalies y Renfe, con un instalador para Windows, Mac y Linux.",
       },
       {
         title: "Se instala solo",
-        body: "Lo abres con la app de Modrinth y ella se encarga de todo: Minecraft, NeoForge y todos los mods, en la versión que toca.",
+        body: "Descargas el instalador, lo abres y la app de Modrinth se encarga del resto: Minecraft, NeoForge y todos los mods, en la versión que toca.",
       },
       {
         title: "El servidor ya está",
@@ -1758,28 +1771,41 @@ const es: Translations = {
     loader: "NeoForge",
     modCount: "Mods",
     version: "Versión",
-    cardNote: "Ya lleva el servidor añadido: no hace falta saber ninguna dirección.",
-    cardCta: "Pídelo en Discord",
+    cardNote: "Ya lleva el servidor añadido: no hace falta saber ninguna dirección. El mismo programa también lo actualiza cuando sale una versión nueva, sin tocar el mapa ni los controles.",
+    cardCta: "Pide la whitelist en Discord",
+    downloadTitle: "Descarga el instalador",
+    downloadFor: "Para {os}",
+    downloadOther: "Otros sistemas",
+    downloadNotes: {
+      windows: "Si sale «Windows protegió su PC», pulsa «Más información» y «Ejecutar de todas formas».",
+      mac: "Descomprímelo y abre «MineUAB Create». La primera vez, en Ajustes del Sistema > Privacidad y seguridad, pulsa «Abrir igualmente».",
+      linux: "Ábrelo con un terminal: sh MineUAB-Create-Linux.sh",
+    },
     joinTitle: "Cómo entrar",
-    joinSubtitle: "Cuatro pasos y ya estás dentro. Los mods, la app los descarga sola.",
+    joinSubtitle: "Cinco pasos y ya estás dentro. Los mods se descargan solos.",
     steps: [
       {
-        title: "Pídenos el modpack",
-        body: "Si quieres jugar, dínoslo en Discord. Te contactaremos para pasarte el modpack y añadir tu nombre de Minecraft a la whitelist.",
-        cta: { label: "Abrir Discord", target: "discord" },
-      },
-      {
         title: "Instala la app de Modrinth",
-        body: "Es gratuita y funciona en Windows, Mac y Linux.",
+        body: "Es gratuita y funciona en Windows, Mac y Linux. Ábrela una vez antes de seguir.",
         cta: { label: "Descargar Modrinth App", target: "modrinth" },
       },
       {
-        title: "Abre el modpack",
-        body: "Abre con la app de Modrinth el archivo que te hemos pasado (acaba en .mrpack). La app instala sola Minecraft, NeoForge y todos los mods: solo tienes que esperar a que termine.",
+        title: "Descarga el instalador",
+        body: "Elige tu sistema: Windows, Mac o Linux. Es un solo archivo y ya lleva todo lo que necesita.",
+        cta: { label: "Ir a las descargas", target: "baixades" },
+      },
+      {
+        title: "Ábrelo y pulsa «Instal·la»",
+        body: "Se abrirá Modrinth App con el modpack: acepta y espera a que termine. Instala sola Minecraft, NeoForge y todos los mods.",
+      },
+      {
+        title: "Pide la whitelist",
+        body: "Dinos tu nombre de Minecraft en Discord y te añadiremos a la whitelist.",
+        cta: { label: "Abrir Discord", target: "discord" },
       },
       {
         title: "Entra en el servidor",
-        body: "Inicia el modpack y ve a Multijugador: MineUAB Create ya está en la lista. La primera vez, crea tu cuenta; las demás, solo tienes que iniciar sesión.",
+        body: "Inicia el modpack y ve a Multijugador: MineUAB Create ya está en la lista. La primera vez, crea tu cuenta; las demás, solo tienes que iniciar sesión. Cuando salga una versión nueva, vuelve a abrir el instalador: actualiza el perfil sin tocar nada tuyo.",
         code: ["/register <contraseña> <contraseña>", "/login <contraseña>"],
       },
     ],
@@ -1880,7 +1906,7 @@ const es: Translations = {
       },
     ],
     ctaTitle: "¿Quieres jugar a MineUAB Create?",
-    ctaBody: "Dínoslo en Discord y te pasaremos el modpack para entrar.",
+    ctaBody: "Descarga el instalador y pídenos la whitelist en Discord.",
   },
   socials: {
     title: "Síguenos",
