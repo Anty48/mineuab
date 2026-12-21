@@ -359,26 +359,26 @@ function detectOs(): Os | null {
   return null;
 }
 
-/** Les tres baixades de l'instal·lador; la del sistema del visitant, gran i amb la nota de com obrir-lo. */
+/** Les tres baixades de l'instal·lador; la del sistema del visitant (o Windows), gran i amb la nota de com obrir-lo. */
 function Downloads() {
   const { t } = useLanguage();
-  const [os, setOs] = useState<Os | null>(null);
-  useEffect(() => setOs(detectOs()), []);
+  // Windows mentre no se sap (i als mòbils): és el que fa servir la majoria.
+  const [os, setOs] = useState<Os>("windows");
+  useEffect(() => {
+    const detected = detectOs();
+    if (detected) setOs(detected);
+  }, []);
   const others = (Object.keys(CREATE_DOWNLOADS) as Os[]).filter((o) => o !== os);
 
   return (
     <div id="baixades" className="scroll-mt-28 border-t-2 border-ink px-5 pb-4 pt-5">
       <p className="field-label">{t("create.downloadTitle")}</p>
-      {os && (
-        <>
-          <a href={CREATE_DOWNLOADS[os]} className="btn-primary mt-3 w-full py-3 text-base" download>
-            {t("create.downloadFor", { os: OS_NAMES[os] })}
-          </a>
-          <p className="mt-2 text-xs leading-relaxed text-ink-600">{t(`create.downloadNotes.${os}`)}</p>
-          <p className="field-label mt-4">{t("create.downloadOther")}</p>
-        </>
-      )}
-      <div className={`mt-2 grid gap-2 ${others.length === 3 ? "grid-cols-3" : "grid-cols-2"}`}>
+      <a href={CREATE_DOWNLOADS[os]} className="btn-primary mt-3 w-full py-3 text-base" download>
+        {t("create.downloadFor", { os: OS_NAMES[os] })}
+      </a>
+      <p className="mt-2 text-xs leading-relaxed text-ink-600">{t(`create.downloadNotes.${os}`)}</p>
+      <p className="field-label mt-4">{t("create.downloadOther")}</p>
+      <div className="mt-2 grid grid-cols-2 gap-2">
         {others.map((o) => (
           <a key={o} href={CREATE_DOWNLOADS[o]} className="btn-secondary py-2 text-sm" download>
             {OS_NAMES[o]}
