@@ -1,15 +1,25 @@
 {
   "minecraft": "1.21.1",
   "neoforge": "21.1.264",
-  "version": "0.17.0-beta",
+  "version": "1.0.0",
   "mods": [
+    {
+      "slug": "advanced-endium",
+      "name": "Advanced Endium",
+      "group": "ciencia",
+      "optional": false,
+      "serverOnly": false,
+      "own": true,
+      "modrinth": false
+    },
     {
       "slug": "another-furniture",
       "name": "Another Furniture",
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "appleskin",
@@ -17,7 +27,26 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "zannaghs-armor-hider",
+      "name": "Armor Hider",
+      "group": "utilitats",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "artifacts",
+      "name": "Artifacts",
+      "group": "exploracio",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "autochefs-delight",
@@ -25,7 +54,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "badoptimizations",
@@ -33,7 +63,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "banner-flags",
@@ -41,7 +72,8 @@
       "group": "paisos",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "barbeques-delight-forge",
@@ -49,7 +81,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "brewin-and-chewin",
@@ -57,7 +90,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "cbc-more-shells",
@@ -65,7 +99,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "cbc-firepower-components",
@@ -73,7 +108,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "cc-sable",
@@ -81,7 +117,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "cc-tweaked",
@@ -89,7 +126,8 @@
       "group": "ciencia",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "cc-cbc",
@@ -97,7 +135,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "chat-heads",
@@ -105,7 +144,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "chefs-delight",
@@ -113,7 +153,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "chemica",
@@ -121,7 +162,8 @@
       "group": "ciencia",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "chunky",
@@ -129,7 +171,8 @@
       "group": "servidor",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "claim-intrusion-alert",
@@ -137,7 +180,8 @@
       "group": "paisos",
       "optional": false,
       "serverOnly": true,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "clumps",
@@ -145,7 +189,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "ly-combat-log",
@@ -153,7 +198,8 @@
       "group": "servidor",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "controlling",
@@ -161,7 +207,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create",
@@ -169,7 +216,8 @@
       "group": "base",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-fd-dough",
@@ -177,7 +225,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-aeronautics",
@@ -185,7 +234,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-aeronautics-transmission-linkage",
@@ -193,7 +243,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-big-cannons",
@@ -201,7 +252,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-big-cannons-advanced-technologies",
@@ -209,7 +261,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-big-cannons-equally-opposite",
@@ -217,7 +270,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-big-cannons-going-ballistic",
@@ -225,7 +279,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "createaddition",
@@ -233,7 +288,8 @@
       "group": "energia-i-industria",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-deco",
@@ -241,7 +297,8 @@
       "group": "trens-i-decoracio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-deep-seas",
@@ -249,7 +306,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-missiles",
@@ -257,7 +315,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "createnuclear",
@@ -265,7 +324,8 @@
       "group": "ciencia",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-optical",
@@ -273,7 +333,8 @@
       "group": "ciencia",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-propulsion-simulated",
@@ -281,7 +342,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-propulsion-simulated-and-chemica-fuels-compatibility",
@@ -289,7 +351,8 @@
       "group": "ciencia",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-railways-navigator",
@@ -297,7 +360,8 @@
       "group": "trens-i-decoracio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "slice-and-dice",
@@ -305,7 +369,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-aeroworks",
@@ -313,7 +378,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-armored-constructs",
@@ -321,7 +387,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-avionics",
@@ -329,7 +396,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-ballast",
@@ -337,7 +405,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "bellsandwhistles",
@@ -345,7 +414,8 @@
       "group": "trens-i-decoracio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-big-pharma",
@@ -353,7 +423,8 @@
       "group": "ciencia",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "bits-n-tracks-ce",
@@ -361,7 +432,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-central-kitchen",
@@ -369,7 +441,26 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "clockware",
+      "name": "Create: Clockware Augments",
+      "group": "energia-i-industria",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "create-configurable-crushing-wheel",
+      "name": "Create: Configurable Machine Outputs",
+      "group": "utilitats",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-connected",
@@ -377,7 +468,8 @@
       "group": "trens-i-decoracio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "copycats",
@@ -385,7 +477,8 @@
       "group": "trens-i-decoracio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-enchantment-industry",
@@ -393,7 +486,8 @@
       "group": "energia-i-industria",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "cgs",
@@ -401,7 +495,8 @@
       "group": "armes",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "interiors",
@@ -409,7 +504,8 @@
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "createlazytick",
@@ -417,7 +513,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "northstar-redux",
@@ -425,7 +522,8 @@
       "group": "ciencia",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-northstar-aeronautics-compatibility",
@@ -433,7 +531,8 @@
       "group": "ciencia",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "numismatics",
@@ -441,7 +540,8 @@
       "group": "economia",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-pantographs-and-wires",
@@ -449,7 +549,8 @@
       "group": "trens-i-decoracio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-power-chip",
@@ -457,7 +558,8 @@
       "group": "energia-i-industria",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-power-components",
@@ -465,7 +567,8 @@
       "group": "energia-i-industria",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "power-grid",
@@ -473,7 +576,8 @@
       "group": "energia-i-industria",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-radars",
@@ -481,7 +585,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "tfmg-community-edition",
@@ -489,7 +594,8 @@
       "group": "energia-i-industria",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-the-air-war",
@@ -497,7 +603,8 @@
       "group": "armes",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-tweaked-controllers",
@@ -505,7 +612,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-ultimate-factory",
@@ -513,7 +621,8 @@
       "group": "energia-i-industria",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "createparachute",
@@ -521,7 +630,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "createbetterfps",
@@ -529,7 +639,17 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "critters-and-companions",
+      "name": "Critters and Companions",
+      "group": "exploracio",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "cuisine-delight",
@@ -537,7 +657,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "cull-leaves",
@@ -545,7 +666,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "cultural-delights",
@@ -553,7 +675,17 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "curios",
+      "name": "Curios API",
+      "group": "utilitats",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "custom-window-title",
@@ -561,7 +693,8 @@
       "group": "presentacio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "default-options",
@@ -569,7 +702,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "drippy-early-loading-module",
@@ -577,7 +711,8 @@
       "group": "presentacio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "drippy-loading-screen",
@@ -585,7 +720,8 @@
       "group": "presentacio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "dynamic-fps",
@@ -593,7 +729,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "easylogin",
@@ -601,7 +738,8 @@
       "group": "servidor",
       "optional": false,
       "serverOnly": true,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "emotecraft",
@@ -609,7 +747,8 @@
       "group": "animacions",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "enchantment-descriptions",
@@ -617,7 +756,17 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "endrem",
+      "name": "End Remastered",
+      "group": "exploracio",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "enders-delight",
@@ -625,7 +774,17 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "enderscape",
+      "name": "Enderscape",
+      "group": "exploracio",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "entityculling",
@@ -633,7 +792,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "fwa",
@@ -641,7 +801,8 @@
       "group": "animacions",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "fancymenu",
@@ -649,7 +810,8 @@
       "group": "presentacio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "farmers-delight",
@@ -657,7 +819,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "farmers-delight-extended",
@@ -665,7 +828,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "fastsuite",
@@ -673,7 +837,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "ferrite-core",
@@ -681,7 +846,17 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "friends-and-foes-forge",
+      "name": "Friends&Foes (Forge/NeoForge)",
+      "group": "exploracio",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "fruits-delight",
@@ -689,7 +864,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "geckolib",
@@ -697,7 +873,8 @@
       "group": "armes",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "gravestone-and-sable-compatibility-patch",
@@ -705,7 +882,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "gravestone-mod",
@@ -713,7 +891,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "hex-casting",
@@ -721,7 +900,8 @@
       "group": "magia",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "treechop",
@@ -729,7 +909,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "immediatelyfast",
@@ -737,7 +918,17 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "incendium",
+      "name": "Incendium Legacy",
+      "group": "exploracio",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "jade",
@@ -745,7 +936,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "jade-addons-forge",
@@ -753,7 +945,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "jei",
@@ -761,7 +954,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "lithium",
@@ -769,7 +963,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "macaws-bridges",
@@ -777,7 +972,8 @@
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "macaws-doors",
@@ -785,7 +981,8 @@
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "macaws-fences-and-walls",
@@ -793,7 +990,8 @@
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "macaws-furniture",
@@ -801,7 +999,8 @@
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "macaws-paths-and-pavings",
@@ -809,7 +1008,8 @@
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "macaws-roofs",
@@ -817,7 +1017,8 @@
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "macaws-stairs",
@@ -825,7 +1026,8 @@
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "macaws-windows",
@@ -833,7 +1035,8 @@
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "modernfix",
@@ -841,7 +1044,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "moreculling",
@@ -849,7 +1053,26 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "more-delight",
+      "name": "More Delight (for Farmer's Delight)",
+      "group": "menjar",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "more-music-discs-records",
+      "name": "More Music Discs (Records)",
+      "group": "exploracio",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "mouse-tweaks",
@@ -857,7 +1080,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "my-nethers-delight",
@@ -865,15 +1089,17 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
-      "slug": "nation",
-      "name": "Nation",
-      "group": "paisos",
+      "slug": "naturalist",
+      "name": "Naturalist",
+      "group": "exploracio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "not-enough-animations",
@@ -881,7 +1107,8 @@
       "group": "animacions",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "oceans-delight",
@@ -889,7 +1116,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "ok-zoomer",
@@ -897,7 +1125,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "open-parties-and-claims",
@@ -905,7 +1134,8 @@
       "group": "servidor",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "opac-essentials",
@@ -913,15 +1143,17 @@
       "group": "paisos",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
-      "slug": "open-parties-and-claims-warfare",
-      "name": "Open Parties and Claims: Warfare",
+      "slug": "pau-i-treva",
+      "name": "Pau i Treva",
       "group": "paisos",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": true,
+      "modrinth": false
     },
     {
       "slug": "ping-wheel",
@@ -929,7 +1161,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "polymorph",
@@ -937,7 +1170,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "rechiseled",
@@ -945,7 +1179,8 @@
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "rechiseled-create",
@@ -953,7 +1188,8 @@
       "group": "construccio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "reeses-sodium-options",
@@ -961,7 +1197,26 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "refield",
+      "name": "Refield",
+      "group": "paisos",
+      "optional": false,
+      "serverOnly": false,
+      "own": false,
+      "modrinth": true
+    },
+    {
+      "slug": "renfe-rodalies-decorations",
+      "name": "Renfe/Rodalies Decorations",
+      "group": "trens-i-decoracio",
+      "optional": false,
+      "serverOnly": false,
+      "own": true,
+      "modrinth": true
     },
     {
       "slug": "betsy-ross",
@@ -969,15 +1224,8 @@
       "group": "paisos",
       "optional": false,
       "serverOnly": false,
-      "own": false
-    },
-    {
-      "slug": "rodalies-decorations",
-      "name": "Rodalies Decorations",
-      "group": "trens-i-decoracio",
-      "optional": false,
-      "serverOnly": false,
-      "own": true
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "rts-building-build-from-above",
@@ -985,7 +1233,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "rustic-delight",
@@ -993,7 +1242,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "sable-explosions-fix",
@@ -1001,7 +1251,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "sable-fix-mod",
@@ -1009,7 +1260,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": true,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "sable-create-aeronautics-collision-damage",
@@ -1017,7 +1269,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "sablecompat",
@@ -1025,7 +1278,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": true,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "shulkerboxtooltip",
@@ -1033,7 +1287,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "simple-radio",
@@ -1041,7 +1296,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "simple-voice-chat",
@@ -1049,7 +1305,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "skinrestorer",
@@ -1057,7 +1314,8 @@
       "group": "servidor",
       "optional": false,
       "serverOnly": true,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "sodium",
@@ -1065,7 +1323,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "sodium-extra",
@@ -1073,7 +1332,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "sophisticated-backpacks",
@@ -1081,7 +1341,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "sophisticated-backpacks-create-integration",
@@ -1089,7 +1350,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "spark",
@@ -1097,7 +1359,8 @@
       "group": "rendiment",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "create-steam-n-rails-1.21.1",
@@ -1105,7 +1368,8 @@
       "group": "trens-i-decoracio",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "sunflower-delight",
@@ -1113,7 +1377,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "tab-was-taken",
@@ -1121,7 +1386,8 @@
       "group": "servidor",
       "optional": false,
       "serverOnly": true,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "terralith",
@@ -1129,7 +1395,8 @@
       "group": "servidor",
       "optional": false,
       "serverOnly": true,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "trailtales-delight",
@@ -1137,7 +1404,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "trashslot",
@@ -1145,7 +1413,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "ubes-delight",
@@ -1153,7 +1422,8 @@
       "group": "menjar",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "vestalihy",
@@ -1161,7 +1431,8 @@
       "group": "naus-i-canons",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "what-are-they-up-to",
@@ -1169,7 +1440,8 @@
       "group": "animacions",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "xaeros-minimap",
@@ -1177,7 +1449,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     },
     {
       "slug": "xaeros-world-map",
@@ -1185,7 +1458,8 @@
       "group": "utilitats",
       "optional": false,
       "serverOnly": false,
-      "own": false
+      "own": false,
+      "modrinth": true
     }
   ],
   "libraries": [
@@ -1234,8 +1508,16 @@
       "name": "Create: Dragons Plus"
     },
     {
+      "slug": "delight-lib",
+      "name": "Delight Lib"
+    },
+    {
       "slug": "dragonlib",
       "name": "DragonLib"
+    },
+    {
+      "slug": "eunomia",
+      "name": "Eunomia"
     },
     {
       "slug": "fusion-connected-textures",
@@ -1332,6 +1614,14 @@
     {
       "slug": "supermartijn642s-core-lib",
       "name": "SuperMartijn642's Core Lib"
+    },
+    {
+      "slug": "trimmed",
+      "name": "Trimmed"
+    },
+    {
+      "slug": "yacl",
+      "name": "YetAnotherConfigLib (YACL)"
     }
   ]
 }

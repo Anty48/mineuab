@@ -26,12 +26,12 @@ const PAGES = {
     ca: {
       title: "MineUAB Create",
       description:
-        "La beta tancada de MineUAB Create, el servidor de mineuab amb el mod Create: com funciona, com entrar-hi i tots els mods del modpack.",
+        "MineUAB Create, el servidor de mineuab amb el mod Create: com funciona, com entrar-hi i tots els mods del modpack.",
     },
     es: {
       title: "MineUAB Create",
       description:
-        "La beta cerrada de MineUAB Create, el servidor de mineuab con el mod Create: cómo funciona, cómo entrar y todos los mods del modpack.",
+        "MineUAB Create, el servidor de mineuab con el mod Create: cómo funciona, cómo entrar y todos los mods del modpack.",
     },
   },
   "/mapa": {

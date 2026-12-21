@@ -165,16 +165,9 @@ export default function CreateContent() {
                   <div className="p-5">
                     {g.body && <p className="mb-4 leading-relaxed text-ink-600">{g.body}</p>}
                     <ul className="flex flex-wrap gap-2">
-                      {mods.map((m) => (
-                        <li key={m.slug}>
-                          <a
-                            href={modrinthUrl(m.slug)}
-                            target="_blank"
-                            rel="noopener noreferrer"
-                            className={`inline-flex items-center gap-2 border-2 border-ink px-2.5 py-1 text-sm font-semibold transition-colors hover:bg-brand-600 hover:text-white ${
-                              m.own ? "bg-brass-100" : "bg-white"
-                            }`}
-                          >
+                      {mods.map((m) => {
+                        const contingut = (
+                          <>
                             {m.own && <PixelStarIcon size={18} className="shrink-0 text-brass-500" />}
                             {m.name}
                             {m.own && (
@@ -185,9 +178,29 @@ export default function CreateContent() {
                                 {t(m.optional ? "create.optional" : "create.serverOnly")}
                               </span>
                             )}
-                          </a>
-                        </li>
-                      ))}
+                          </>
+                        );
+                        const estil = `inline-flex items-center gap-2 border-2 border-ink px-2.5 py-1 text-sm font-semibold ${
+                          m.own ? "bg-brass-100" : "bg-white"
+                        }`;
+                        return (
+                          <li key={m.slug}>
+                            {/* Els mods propis que no són a Modrinth no tenen pàgina on enllaçar. */}
+                            {m.modrinth ? (
+                              <a
+                                href={modrinthUrl(m.slug)}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={`${estil} transition-colors hover:bg-brand-600 hover:text-white`}
+                              >
+                                {contingut}
+                              </a>
+                            ) : (
+                              <span className={estil}>{contingut}</span>
+                            )}
+                          </li>
+                        );
+                      })}
                     </ul>
                   </div>
                 </section>

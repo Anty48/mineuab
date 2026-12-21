@@ -746,13 +746,13 @@ const ca = {
     ctaTitle: "No hi trobes la teva pregunta?",
     ctaBody: "Pregunta-ho al Discord i t'hi ajudarem.",
   },
-  // Pàgina /create: la beta de MineUAB Create. Hi va només el que ja tenim confirmat.
+  // Pàgina /create: MineUAB Create (1.0 des del 22/12; continua amb whitelist). Hi va només el que ja tenim confirmat.
   // La llista de mods surt de src/lib/createModpack.json; aquí només hi ha el text de cada grup.
   create: {
     title: "MineUAB Create",
     subtitle:
-      "El nou servidor de mineuab amb el mod Create: màquines, trens, ciència i molt més. Ara mateix està en beta tancada.",
-    howTitle: "Com funciona la beta",
+      "El nou servidor de mineuab amb el mod Create: màquines, trens, ciència i molt més. Per entrar-hi cal ser a la whitelist.",
+    howTitle: "Com funciona",
     howSubtitle:
       "No cal instal·lar res a mà ni saber cap adreça: t'ho donem tot preparat.",
     points: [
@@ -769,13 +769,13 @@ const ca = {
         body: "Al menú Multijugador ja hi trobaràs MineUAB Create. No cal que en sàpigues l'adreça.",
       },
       {
-        title: "Només per als de la beta",
-        body: "No publiquem l'adreça i el servidor té whitelist: només hi entren els jugadors de la beta.",
+        title: "Amb whitelist",
+        body: "No publiquem l'adreça i el servidor té whitelist: només hi entren els jugadors que hi hem afegit.",
       },
     ],
     cardTag: "Modpack",
     status: "Estat",
-    statusValue: "Beta tancada",
+    statusValue: "Versió 1.0, amb whitelist",
     minecraft: "Minecraft",
     loader: "NeoForge",
     modCount: "Mods",
@@ -787,7 +787,7 @@ const ca = {
     steps: [
       {
         title: "Demana'ns el modpack",
-        body: "Si vols provar la beta, digues-nos-ho al Discord. Et contactarem per passar-te el modpack i afegir el teu nom de Minecraft a la whitelist.",
+        body: "Si vols jugar-hi, digues-nos-ho al Discord. Et contactarem per passar-te el modpack i afegir el teu nom de Minecraft a la whitelist.",
         cta: { label: "Obrir Discord", target: "discord" },
       },
       {
@@ -809,8 +809,8 @@ const ca = {
       "Si l'app et pregunta pels mods opcionals (el minimapa i el mapa del món de Xaero), tria els que vulguis: pots jugar amb ells o sense.",
     modsTitle: "Els mods",
     modsSubtitle: "{count} mods. Clica'n un per veure què fa.",
-    ownNote: "Els mods amb estrella són de l'Anty48, que també ha muntat el servidor i ha fet els esquemes d'estacions i trens del modpack.",
-    ownTag: "De l'Anty48",
+    ownNote: "Els mods amb estrella els hem fet nosaltres. Els blocs de Rodalies i Renfe són de l'Anty48, que també ha muntat el servidor i ha fet els esquemes d'estacions i trens del modpack. Pau i Treva i Advanced Endium són del David.",
+    ownTag: "Nostre",
     optional: "Opcional",
     serverOnly: "Només al servidor",
     libraries: "I {count} llibreries que fan servir aquests mods",
@@ -857,6 +857,11 @@ const ca = {
         body: "Funda un país, declara la guerra o fes aliances i conquesta territori chunk a chunk. Parla només amb els del teu país, penja-hi una bandera amb la imatge que vulguis i sàpigues qui entra al teu territori.",
       },
       {
+        id: "exploracio",
+        title: "Exploració",
+        body: "El Nether i l'End refets, amb biomes, estructures i criatures noves. Un portal de l'End que demana dotze ulls diferents, tresors amb poders, desenes d'animals nous i més discs de música. Bona part ho va proposar el 23_Cube_23.",
+      },
+      {
         id: "menjar",
         title: "Menjar",
         body: "La cuina de Farmer's Delight i els seus complements (fermentats, peix i marisc, el Nether i l'End, cuines d'arreu del món), automatitzada amb Create.",
@@ -897,8 +902,8 @@ const ca = {
         body: "Sodium i companyia, perquè vagi fluid fins i tot en ordinadors modestos.",
       },
     ],
-    ctaTitle: "Vols provar MineUAB Create?",
-    ctaBody: "Digues-nos-ho al Discord i et passarem el modpack per entrar a la beta.",
+    ctaTitle: "Vols jugar a MineUAB Create?",
+    ctaBody: "Digues-nos-ho al Discord i et passarem el modpack per entrar-hi.",
   },
   socials: {
     title: "Segueix-nos",
@@ -1724,8 +1729,8 @@ const es: Translations = {
   create: {
     title: "MineUAB Create",
     subtitle:
-      "El nuevo servidor de mineuab con el mod Create: máquinas, trenes, ciencia y mucho más. Ahora mismo está en beta cerrada.",
-    howTitle: "Cómo funciona la beta",
+      "El nuevo servidor de mineuab con el mod Create: máquinas, trenes, ciencia y mucho más. Para entrar hay que estar en la whitelist.",
+    howTitle: "Cómo funciona",
     howSubtitle:
       "No hace falta instalar nada a mano ni saber ninguna dirección: te lo damos todo preparado.",
     points: [
@@ -1742,13 +1747,13 @@ const es: Translations = {
         body: "En el menú Multijugador ya encontrarás MineUAB Create. No hace falta que sepas la dirección.",
       },
       {
-        title: "Solo para los de la beta",
-        body: "No publicamos la dirección y el servidor tiene whitelist: solo entran los jugadores de la beta.",
+        title: "Con whitelist",
+        body: "No publicamos la dirección y el servidor tiene whitelist: solo entran los jugadores que hemos añadido.",
       },
     ],
     cardTag: "Modpack",
     status: "Estado",
-    statusValue: "Beta cerrada",
+    statusValue: "Versión 1.0, con whitelist",
     minecraft: "Minecraft",
     loader: "NeoForge",
     modCount: "Mods",
@@ -1760,7 +1765,7 @@ const es: Translations = {
     steps: [
       {
         title: "Pídenos el modpack",
-        body: "Si quieres probar la beta, dínoslo en Discord. Te contactaremos para pasarte el modpack y añadir tu nombre de Minecraft a la whitelist.",
+        body: "Si quieres jugar, dínoslo en Discord. Te contactaremos para pasarte el modpack y añadir tu nombre de Minecraft a la whitelist.",
         cta: { label: "Abrir Discord", target: "discord" },
       },
       {
@@ -1782,8 +1787,8 @@ const es: Translations = {
       "Si la app te pregunta por los mods opcionales (el minimapa y el mapa del mundo de Xaero), elige los que quieras: puedes jugar con ellos o sin ellos.",
     modsTitle: "Los mods",
     modsSubtitle: "{count} mods. Pulsa en uno para ver qué hace.",
-    ownNote: "Los mods con estrella son de Anty48, que también ha montado el servidor y ha hecho los esquemas de estaciones y trenes del modpack.",
-    ownTag: "De Anty48",
+    ownNote: "Los mods con estrella los hemos hecho nosotros. Los bloques de Rodalies y Renfe son de Anty48, que también ha montado el servidor y ha hecho los esquemas de estaciones y trenes del modpack. Pau i Treva y Advanced Endium son de David.",
+    ownTag: "Nuestro",
     optional: "Opcional",
     serverOnly: "Solo en el servidor",
     libraries: "Y {count} librerías que usan estos mods",
@@ -1829,6 +1834,11 @@ const es: Translations = {
         body: "Funda un país, declara la guerra o haz alianzas y conquista territorio chunk a chunk. Habla solo con los de tu país, cuelga una bandera con la imagen que quieras y entérate de quién entra en tu territorio.",
       },
       {
+        id: "exploracio",
+        title: "Exploración",
+        body: "El Nether y el End rehechos, con biomas, estructuras y criaturas nuevas. Un portal del End que pide doce ojos distintos, tesoros con poderes, decenas de animales nuevos y más discos de música. Buena parte la propuso 23_Cube_23.",
+      },
+      {
         id: "menjar",
         title: "Comida",
         body: "La cocina de Farmer's Delight y sus complementos (fermentados, pescado y marisco, el Nether y el End, cocinas de todo el mundo), automatizada con Create.",
@@ -1869,8 +1879,8 @@ const es: Translations = {
         body: "Sodium y compañía, para que vaya fluido incluso en ordenadores modestos.",
       },
     ],
-    ctaTitle: "¿Quieres probar MineUAB Create?",
-    ctaBody: "Dínoslo en Discord y te pasaremos el modpack para entrar en la beta.",
+    ctaTitle: "¿Quieres jugar a MineUAB Create?",
+    ctaBody: "Dínoslo en Discord y te pasaremos el modpack para entrar.",
   },
   socials: {
     title: "Síguenos",
