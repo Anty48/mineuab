@@ -746,12 +746,12 @@ const ca = {
     ctaTitle: "No hi trobes la teva pregunta?",
     ctaBody: "Pregunta-ho al Discord i t'hi ajudarem.",
   },
-  // Pàgina /create: MineUAB Create (1.0 des del 22/12; continua amb whitelist). Hi va només el que ja tenim confirmat.
+  // Pàgina /create: MineUAB Create (1.0 des del 22/12, obert a tothom, sense whitelist). Hi va només el que ja tenim confirmat.
   // La llista de mods surt de src/lib/createModpack.json; aquí només hi ha el text de cada grup.
   create: {
     title: "MineUAB Create",
     subtitle:
-      "El nou servidor de mineuab amb el mod Create: màquines, trens, ciència i molt més. Per entrar-hi cal ser a la whitelist.",
+      "El nou servidor de mineuab amb el mod Create: màquines, trens, ciència i molt més. Obert a tothom: baixa l'instal·lador i entra.",
     howTitle: "Com funciona",
     howSubtitle:
       "No cal instal·lar res a mà ni saber cap adreça: t'ho donem tot preparat.",
@@ -769,19 +769,19 @@ const ca = {
         body: "Al menú Multijugador ja hi trobaràs MineUAB Create. No cal que en sàpigues l'adreça.",
       },
       {
-        title: "Amb whitelist",
-        body: "No publiquem l'adreça i el servidor té whitelist: només hi entren els jugadors que hi hem afegit.",
+        title: "Obert a tothom",
+        body: "No cal demanar accés: baixa l'instal·lador, entra i crea't el compte.",
       },
     ],
     cardTag: "Modpack",
     status: "Estat",
-    statusValue: "Versió 1.0, amb whitelist",
+    statusValue: "Versió 1.0, obert a tothom",
     minecraft: "Minecraft",
     loader: "NeoForge",
     modCount: "Mods",
     version: "Versió",
     cardNote: "Ja porta el servidor afegit: no cal saber cap adreça. El mateix programa també el posa al dia quan surt una versió nova, sense tocar el mapa ni els controls.",
-    cardCta: "Demana la whitelist al Discord",
+    cardCta: "Uneix-te al Discord",
     downloadTitle: "Baixa l'instal·lador",
     downloadFor: "Per a {os}",
     downloadOther: "Altres sistemes",
@@ -808,8 +808,8 @@ const ca = {
         body: "S'obrirà Modrinth App amb el modpack: accepta i espera que acabi. Instal·la sola Minecraft, NeoForge i tots els mods.",
       },
       {
-        title: "Demana la whitelist",
-        body: "Digues-nos el teu nom de Minecraft al Discord i t'afegirem a la whitelist.",
+        title: "Uneix-te al Discord",
+        body: "Allà anunciem les novetats i trobaràs la comunitat. Si tens cap problema per entrar, digues-nos-ho.",
         cta: { label: "Obrir Discord", target: "discord" },
       },
       {
@@ -916,7 +916,7 @@ const ca = {
       },
     ],
     ctaTitle: "Vols jugar a MineUAB Create?",
-    ctaBody: "Baixa l'instal·lador i demana'ns la whitelist al Discord.",
+    ctaBody: "Baixa l'instal·lador i entra. Al Discord trobaràs la comunitat.",
   },
   socials: {
     title: "Segueix-nos",
@@ -1742,7 +1742,7 @@ const es: Translations = {
   create: {
     title: "MineUAB Create",
     subtitle:
-      "El nuevo servidor de mineuab con el mod Create: máquinas, trenes, ciencia y mucho más. Para entrar hay que estar en la whitelist.",
+      "El nuevo servidor de mineuab con el mod Create: máquinas, trenes, ciencia y mucho más. Abierto a todos: descarga el instalador y entra.",
     howTitle: "Cómo funciona",
     howSubtitle:
       "No hace falta instalar nada a mano ni saber ninguna dirección: te lo damos todo preparado.",
@@ -1760,19 +1760,19 @@ const es: Translations = {
         body: "En el menú Multijugador ya encontrarás MineUAB Create. No hace falta que sepas la dirección.",
       },
       {
-        title: "Con whitelist",
-        body: "No publicamos la dirección y el servidor tiene whitelist: solo entran los jugadores que hemos añadido.",
+        title: "Abierto a todos",
+        body: "No hace falta pedir acceso: descarga el instalador, entra y créate la cuenta.",
       },
     ],
     cardTag: "Modpack",
     status: "Estado",
-    statusValue: "Versión 1.0, con whitelist",
+    statusValue: "Versión 1.0, abierto a todos",
     minecraft: "Minecraft",
     loader: "NeoForge",
     modCount: "Mods",
     version: "Versión",
     cardNote: "Ya lleva el servidor añadido: no hace falta saber ninguna dirección. El mismo programa también lo actualiza cuando sale una versión nueva, sin tocar el mapa ni los controles.",
-    cardCta: "Pide la whitelist en Discord",
+    cardCta: "Únete al Discord",
     downloadTitle: "Descarga el instalador",
     downloadFor: "Para {os}",
     downloadOther: "Otros sistemas",
@@ -1799,8 +1799,8 @@ const es: Translations = {
         body: "Se abrirá Modrinth App con el modpack: acepta y espera a que termine. Instala sola Minecraft, NeoForge y todos los mods.",
       },
       {
-        title: "Pide la whitelist",
-        body: "Dinos tu nombre de Minecraft en Discord y te añadiremos a la whitelist.",
+        title: "Únete al Discord",
+        body: "Allí anunciamos las novedades y encontrarás a la comunidad. Si tienes algún problema para entrar, dínoslo.",
         cta: { label: "Abrir Discord", target: "discord" },
       },
       {
@@ -1906,7 +1906,7 @@ const es: Translations = {
       },
     ],
     ctaTitle: "¿Quieres jugar a MineUAB Create?",
-    ctaBody: "Descarga el instalador y pídenos la whitelist en Discord.",
+    ctaBody: "Descarga el instalador y entra. En Discord encontrarás a la comunidad.",
   },
   socials: {
     title: "Síguenos",
