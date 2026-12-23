@@ -4,6 +4,7 @@ import andanaFerros from "@/assets/gallery/andana-ferros.jpg";
 import entradaFerros from "@/assets/gallery/entrada-ferros.jpg";
 import placaCivicaPluja from "@/assets/gallery/placa-civica-pluja.jpg";
 import trinxera from "@/assets/gallery/trinxera.jpg";
+import presaCreate from "@/assets/create/presa.jpg";
 
 export interface GalleryItem {
   /** Clau dins de gallery.items a translations.ts (el peu de foto). */
@@ -31,4 +32,6 @@ export const PHOTOS = {
   entradaFerros,
   placaCivicaPluja,
   trinxera,
+  /** La presa del MineUAB Create, a trenc d'alba. */
+  presaCreate,
 };

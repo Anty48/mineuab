@@ -1,8 +1,10 @@
 "use client";
 
+import { useState } from "react";
 import { useLanguage } from "@/i18n/LanguageProvider";
-import { DISCORD_URL, SERVER_ADDRESS, WHITELIST_ENABLED } from "@/lib/links";
-import { DiscordIcon } from "@/components/icons";
+import { DISCORD_URL, MODRINTH_APP_URL, SERVER_ADDRESS, WHITELIST_ENABLED } from "@/lib/links";
+import { DiscordIcon, GrassBlockIcon, PixelCogIcon } from "@/components/icons";
+import ModpackCard from "@/components/ModpackCard";
 import SectionHeading from "@/components/SectionHeading";
 import ServerCard from "@/components/ServerCard";
 import WhitelistRequest from "@/components/WhitelistRequest";
@@ -12,32 +14,58 @@ interface Step {
   body: string;
   /** Línies que es mostren com a ordres; `{address}` es substitueix per l'adreça del servidor. */
   code?: readonly string[];
-  /** Text d'un botó de Discord al final del pas. */
-  cta?: string;
+  /** Botó al final del pas: "discord", "modrinth" (la descàrrega de Modrinth App) o "baixades" (la fitxa). */
+  cta?: { label: string; target: string };
   /** El pas de demanar accés, amb el formulari de la whitelist. */
   whitelist?: boolean;
 }
 
+const SERVERS = [
+  { key: "mineuab", Icon: GrassBlockIcon },
+  { key: "create", Icon: PixelCogIcon },
+] as const;
+
 export default function HowToJoin() {
   const { t, raw } = useLanguage();
-  const baseSteps = raw<Step[]>("howToJoin.steps") ?? [];
-  const steps: Step[] = WHITELIST_ENABLED
-    ? [{ ...raw<Step>("howToJoin.whitelistStep"), whitelist: true }, ...baseSteps]
-    : baseSteps;
+  const [server, setServer] = useState<(typeof SERVERS)[number]["key"]>("mineuab");
+  const steps: Step[] = [...(raw<Step[]>(`howToJoin.${server === "create" ? "createSteps" : "steps"}`) ?? [])];
+  if (WHITELIST_ENABLED && server === "mineuab") {
+    steps.unshift({ ...raw<Step>("howToJoin.whitelistStep"), whitelist: true });
+  }
 
   return (
-    <section id="com-entrar" className="pb-20 pt-4 md:pb-28 md:pt-8">
+    <section id="com-entrar" className="edge-bottom pb-20 pt-4 [--edge:#f4f1ea] md:pb-28 md:pt-8">
       <div className="container-page">
         <SectionHeading
           title={t("howToJoin.title")}
           subtitle={t("howToJoin.subtitle")}
         />
 
+        <div role="group" aria-label={t("howToJoin.serverLabel")} className="mt-10 grid gap-3 sm:grid-cols-2">
+          {SERVERS.map(({ key, Icon }) => (
+            <button
+              key={key}
+              type="button"
+              aria-pressed={server === key}
+              onClick={() => setServer(key)}
+              className="group flex items-center gap-4 border-2 border-ink bg-paper-50 px-5 py-4 text-left transition-colors hover:bg-white aria-pressed:bg-brand-600 aria-pressed:text-white"
+            >
+              <Icon size={32} className="shrink-0" />
+              <span>
+                <span className="block font-display text-xl font-extrabold">{t(`howToJoin.servers.${key}.name`)}</span>
+                <span className="block text-sm text-ink-600 group-aria-pressed:text-white/90">
+                  {t(`howToJoin.servers.${key}.note`)}
+                </span>
+              </span>
+            </button>
+          ))}
+        </div>
+
         <div className="mt-14 grid gap-16 lg:grid-cols-[1fr_minmax(0,27rem)] lg:gap-14">
           <div>
             <ol>
               {steps.map((step, i) => (
-                <li key={i} className="relative grid grid-cols-[3.5rem_1fr] gap-5 pb-12 last:pb-0">
+                <li key={step.title} className="relative grid grid-cols-[3.5rem_1fr] gap-5 pb-12 last:pb-0">
                   {/* Línia puntejada fins al pas següent. */}
                   {i < steps.length - 1 && (
                     <span
@@ -66,18 +94,7 @@ export default function HowToJoin() {
                     )}
 
                     {step.whitelist && <WhitelistRequest />}
-
-                    {step.cta && (
-                      <a
-                        href={DISCORD_URL}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        className="btn-primary mt-5"
-                      >
-                        <DiscordIcon size={18} />
-                        {step.cta}
-                      </a>
-                    )}
+                    {step.cta && <StepCta {...step.cta} />}
                   </div>
                 </li>
               ))}
@@ -89,10 +106,36 @@ export default function HowToJoin() {
           </div>
 
           <div>
-            <ServerCard className="mx-auto lg:sticky lg:top-28" />
+            {server === "create" ? (
+              <ModpackCard className="mx-auto" />
+            ) : (
+              <ServerCard className="mx-auto lg:sticky lg:top-28" />
+            )}
           </div>
         </div>
       </div>
     </section>
+  );
+}
+
+function StepCta({ label, target }: NonNullable<Step["cta"]>) {
+  if (target === "baixades") {
+    return (
+      <a href="#baixades" className="btn-secondary mt-5">
+        {label}
+      </a>
+    );
+  }
+  const discord = target === "discord";
+  return (
+    <a
+      href={discord ? DISCORD_URL : MODRINTH_APP_URL}
+      target="_blank"
+      rel="noopener noreferrer"
+      className={`${discord ? "btn-primary" : "btn-secondary"} mt-5`}
+    >
+      {discord && <DiscordIcon size={18} />}
+      {label}
+    </a>
   );
 }

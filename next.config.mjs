@@ -9,7 +9,8 @@ const PERFILS = process.env.NEXT_PUBLIC_PROFILES_URL ? new URL(process.env.NEXT_
 // Què pot carregar la web i d'on. Next posa scripts i estils al mateix HTML, per això cal 'unsafe-inline'.
 const CSP = [
   "default-src 'self'",
-  "script-src 'self' 'unsafe-inline'",
+  // `next dev` necessita eval per recarregar els canvis; la web publicada no.
+  `script-src 'self' 'unsafe-inline'${process.env.NODE_ENV === "development" ? " 'unsafe-eval'" : ""}`,
   "style-src 'self' 'unsafe-inline'",
   // Les cares i les skins dels jugadors i les icones de les receptes venen del servidor; blob: i data: per a
   // les textures del visor de skins en 3D.

@@ -64,6 +64,21 @@ const ca = {
     subtitle:
       "Un servidor fet per estudiants de la Universitat Autònoma de Barcelona i obert a tothom, siguis o no de la UAB.",
     ctaDiscord: "Uneix-te al Discord",
+    servers: {
+      mineuab: { body: "L'Autònoma, bloc a bloc. Amb Minecraft Java, sense mods." },
+      create: {
+        body: "Màquines, trens, ciència i avions. Amb un modpack.",
+        label: "Com s'hi entra",
+        value: "L'instal·lador ho fa sol",
+        cta: "Entra al Create",
+      },
+    },
+  },
+  createBanner: {
+    titleLead: "Màquines, ciència, trens, avions",
+    titleAccent: "i molt més",
+    subtitle: "El segon servidor de mineuab. Obert a tothom.",
+    more: "Què hi ha",
   },
   disclaimer: {
     tag: "Avís",
@@ -71,9 +86,13 @@ const ca = {
     short: "Encara no som un projecte oficial de la UAB, però hi estem treballant.",
   },
   howToJoin: {
-    title: "Com entrar al servidor",
-    subtitle:
-      "Copia l'adreça, obre Minecraft i segueix aquests passos. En un parell de minuts ja hi ets.",
+    title: "Com entrar",
+    subtitle: "Tenim dos servidors. Tria on vols jugar i segueix els passos.",
+    serverLabel: "Servidor",
+    servers: {
+      mineuab: { name: "mineuab", note: "Minecraft Java, sense mods" },
+      create: { name: "MineUAB Create", note: "Amb un modpack" },
+    },
     steps: [
       {
         title: "Obre Minecraft",
@@ -92,7 +111,29 @@ const ca = {
       {
         title: "Uneix-te al Discord",
         body: "Allà anunciem els esdeveniments i les novetats, i és on trobaràs la comunitat.",
-        cta: "Obrir Discord",
+        cta: { label: "Obrir Discord", target: "discord" },
+      },
+    ],
+    // El resum dels passos de create.steps, per a qui ve de l'inici.
+    createSteps: [
+      {
+        title: "Baixa l'app de Modrinth",
+        body: "És gratuïta i funciona a Windows, Mac i Linux. Obre-la un cop abans de continuar.",
+        cta: { label: "Descarregar Modrinth App", target: "modrinth" },
+      },
+      {
+        title: "Baixa l'instal·lador i clica «Instal·la»",
+        body: "Minecraft, NeoForge i tots els mods s'instal·len sols.",
+        cta: { label: "Anar a les baixades", target: "baixades" },
+      },
+      {
+        title: "Dona-li 4 GB de RAM o més",
+        body: "A la configuració de la instància. Per defecte en posa 2, que no és suficient.",
+      },
+      {
+        title: "Clica «Entrar a MineUAB Create»",
+        body: "És al menú principal, i no cal cap adreça. El primer cop, crea el teu compte. Les altres vegades, només cal iniciar sessió.",
+        code: ["/register <contrasenya> <contrasenya>", "/login <contrasenya>"],
       },
     ],
     // Només surt si WHITELIST_ENABLED és true (src/lib/links.ts), com a primer pas.
@@ -1088,6 +1129,21 @@ const es: Translations = {
     subtitle:
       "Un servidor hecho por estudiantes de la Universidad Autónoma de Barcelona y abierto a todo el mundo, seas o no de la UAB.",
     ctaDiscord: "Únete al Discord",
+    servers: {
+      mineuab: { body: "La Autónoma, bloque a bloque. Con Minecraft Java, sin mods." },
+      create: {
+        body: "Máquinas, trenes, ciencia y aviones. Con un modpack.",
+        label: "Cómo se entra",
+        value: "El instalador lo hace solo",
+        cta: "Entra en Create",
+      },
+    },
+  },
+  createBanner: {
+    titleLead: "Máquinas, ciencia, trenes, aviones",
+    titleAccent: "y mucho más",
+    subtitle: "El segundo servidor de mineuab. Abierto a todo el mundo.",
+    more: "Qué hay",
   },
   disclaimer: {
     tag: "Aviso",
@@ -1095,9 +1151,13 @@ const es: Translations = {
     short: "Todavía no somos un proyecto oficial de la UAB, pero estamos en ello.",
   },
   howToJoin: {
-    title: "Cómo entrar al servidor",
-    subtitle:
-      "Copia la dirección, abre Minecraft y sigue estos pasos. En un par de minutos ya estás dentro.",
+    title: "Cómo entrar",
+    subtitle: "Tenemos dos servidores. Elige dónde quieres jugar y sigue los pasos.",
+    serverLabel: "Servidor",
+    servers: {
+      mineuab: { name: "mineuab", note: "Minecraft Java, sin mods" },
+      create: { name: "MineUAB Create", note: "Con un modpack" },
+    },
     steps: [
       {
         title: "Abre Minecraft",
@@ -1116,7 +1176,28 @@ const es: Translations = {
       {
         title: "Únete al Discord",
         body: "Allí anunciamos los eventos y las novedades, y es donde encontrarás a la comunidad.",
-        cta: "Abrir Discord",
+        cta: { label: "Abrir Discord", target: "discord" },
+      },
+    ],
+    createSteps: [
+      {
+        title: "Descarga la app de Modrinth",
+        body: "Es gratuita y funciona en Windows, Mac y Linux. Ábrela una vez antes de seguir.",
+        cta: { label: "Descargar Modrinth App", target: "modrinth" },
+      },
+      {
+        title: "Descarga el instalador y pulsa «Instal·la»",
+        body: "Minecraft, NeoForge y todos los mods se instalan solos.",
+        cta: { label: "Ir a las descargas", target: "baixades" },
+      },
+      {
+        title: "Dale 4 GB de RAM o más",
+        body: "En la configuración de la instancia. Por defecto pone 2, que no es suficiente.",
+      },
+      {
+        title: "Pulsa «Entrar a MineUAB Create»",
+        body: "Está en el menú principal, y no hace falta ninguna dirección. La primera vez, crea tu cuenta. Las siguientes, solo tienes que iniciar sesión.",
+        code: ["/register <contraseña> <contraseña>", "/login <contraseña>"],
       },
     ],
     whitelistStep: {

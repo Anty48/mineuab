@@ -2,27 +2,13 @@
 
 import Image from "next/image";
 import { useLanguage } from "@/i18n/LanguageProvider";
-import { DISCORD_URL, SERVER_ADDRESS } from "@/lib/links";
+import { DISCORD_URL } from "@/lib/links";
 import { PHOTOS } from "@/lib/gallery";
-import { useCopyToClipboard } from "@/lib/useCopyToClipboard";
-import { useServerStatus } from "@/lib/useServerStatus";
-import { CheckIcon, CopyIcon, DiscordIcon } from "@/components/icons";
+import { DiscordIcon } from "@/components/icons";
+import ServerChoice from "@/components/ServerChoice";
 
 export default function Hero() {
   const { t } = useLanguage();
-  const { copied, copy } = useCopyToClipboard();
-  const status = useServerStatus();
-
-  let statusLabel = "";
-  if (status) {
-    statusLabel = !status.online
-      ? t("server.offline")
-      : status.players === 0
-        ? t("server.online")
-        : t(status.players === 1 ? "server.playersOne" : "server.playersMany", {
-            count: status.players,
-          });
-  }
 
   return (
     <section className="relative isolate overflow-hidden">
@@ -64,49 +50,17 @@ export default function Hero() {
             {t("hero.subtitle")}
           </p>
 
-          {/* L'adreça del servidor, amb el botó de copiar enganxat. */}
-          <div className="mt-8 flex w-full max-w-lg flex-col border-2 border-ink bg-paper-50 text-left shadow-block sm:flex-row">
-            <div className="min-w-0 flex-1 px-4 py-3">
-              <span className="field-label block">{t("server.ipLabel")}</span>
-              <span className="block select-all truncate font-mono text-xl font-bold">
-                {SERVER_ADDRESS}
-              </span>
-            </div>
-            <button
-              type="button"
-              onClick={() => copy(SERVER_ADDRESS)}
-              className="flex shrink-0 items-center justify-center gap-2 border-t-2 border-ink bg-brand-600 px-5 py-3 font-bold text-white transition-colors hover:bg-brand-700 active:bg-brand-800 sm:border-l-2 sm:border-t-0"
-            >
-              {copied ? <CheckIcon size={20} /> : <CopyIcon size={20} />}
-              <span aria-live="polite">{copied ? t("server.copied") : t("server.copy")}</span>
-            </button>
-          </div>
+          <ServerChoice />
 
-          <div className="mt-6 flex flex-wrap items-center justify-center gap-x-6 gap-y-4">
-            <a
-              href={DISCORD_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-secondary"
-            >
-              <DiscordIcon size={18} />
-              {t("hero.ctaDiscord")}
-            </a>
-            {status && (
-              <p className="flex items-center gap-2 text-sm font-semibold text-ink-700">
-                <span
-                  aria-hidden
-                  className={`h-2.5 w-2.5 ${status.online ? "animate-blink bg-brand-500" : "bg-terra-500"}`}
-                />
-                {statusLabel}
-                {status.version && (
-                  <span className="font-normal text-ink-500">
-                    · {t("server.version")} {status.version}
-                  </span>
-                )}
-              </p>
-            )}
-          </div>
+          <a
+            href={DISCORD_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-secondary mt-8"
+          >
+            <DiscordIcon size={18} />
+            {t("hero.ctaDiscord")}
+          </a>
         </div>
       </div>
     </section>
