@@ -37,7 +37,7 @@ npm start
 - `/receptes`: les receptes pròpies del servidor (Craftorithm), en directe des del plugin MineUABPerfil: cada una amb la seva interfície de Minecraft (taula de treball, forn, altar de pocions...), les icones del texture pack i el nom i la descripció dels ítems com al joc. Quan l'staff n'afegeix una al servidor, surt sola.
 - `/galeria`: galeria de construccions, amb un visor a pantalla completa (fletxes per moure't, Esc per tancar).
 - `/normes`: normes del servidor, amb un índex al costat. **Provisionals** fins que tinguem les definitives.
-- `/faq`: preguntes freqüents.
+- `/faq`: preguntes freqüents, en tres grups (els dos servidors, mineuab i el Create).
 - `/historia`: la nostra història, com una línia del temps.
 - `/create`: la beta tancada de **MineUAB Create**, el servidor amb el mod Create: com funciona, com entrar-hi amb el modpack (sense mostrar l'adreça del servidor) i la llista de mods per grups. Només hi posem el que ja està confirmat.
 
@@ -98,7 +98,7 @@ src/
 
 Per afegir una pàgina, creeu-la a `src/app/(ca)/`, afegiu-ne l'altra versió a `src/app/(es)/es/` i el títol i la descripció a [`src/i18n/seo.ts`](src/i18n/seo.ts) (així també surt al mapa del lloc).
 
-Tots els textos, en català i en castellà, són a [`src/i18n/translations.ts`](src/i18n/translations.ts): les normes a `rules.sections`, les preguntes freqüents a `faq.items`, els peus de foto de la galeria a `gallery.items` i les paraules de la cinta verda a `marquee`.
+Tots els textos, en català i en castellà, són a [`src/i18n/translations.ts`](src/i18n/translations.ts): les normes a `rules.sections`, les preguntes freqüents a `faq.groups`, els peus de foto de la galeria a `gallery.items` i les paraules de la cinta verda a `marquee`.
 
 Per afegir una construcció a la galeria, exporta la captura en JPEG a `src/assets/gallery/`, importa-la a [`src/lib/gallery.ts`](src/lib/gallery.ts) i afegeix-ne el peu de foto a `gallery.items` en tots dos idiomes. Les quatre primeres fotos de la llista també surten a l'inici.
 

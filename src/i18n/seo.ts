@@ -115,11 +115,11 @@ const PAGES = {
   "/faq": {
     ca: {
       title: "Preguntes freqüents",
-      description: "Com entrar, quina versió cal, com registrar-se i altres dubtes sobre el servidor de Minecraft mineuab.",
+      description: "Com entrar, quina versió cal, com registrar-se i altres dubtes sobre mineuab i MineUAB Create.",
     },
     es: {
       title: "Preguntas frecuentes",
-      description: "Cómo entrar, qué versión hace falta, cómo registrarse y otras dudas sobre el servidor de Minecraft mineuab.",
+      description: "Cómo entrar, qué versión hace falta, cómo registrarse y otras dudas sobre mineuab y MineUAB Create.",
     },
   },
   "/historia": {

@@ -464,7 +464,7 @@ const ca = {
     subtitle: "Unes quantes normes perquè tothom s'hi senti a gust.",
     index: "Índex",
     sanctionsTitle: "Sancions",
-    note: "Les normes poden canviar a mesura que el servidor creixi. Si canvien, ho avisarem al Discord. Última actualització: octubre de 2026.",
+    note: "Les normes poden canviar a mesura que el servidor creixi. Si canvien, ho avisarem al Discord. Última actualització: desembre de 2026.",
     sections: [
       {
         title: "Respecte i convivència",
@@ -543,6 +543,21 @@ const ca = {
           "Res d'enllaços sospitosos, estafes ni regals falsos («Nitro gratis», regals de Steam…). Si te n'arriba un, no l'obris i avisa l'staff.",
           "Als canals de veu, res de sorolls molestos, música pel micro ni abusar de la soundboard.",
           "També cal complir les condicions del servei i les normes de la comunitat de Discord.",
+        ],
+      },
+      // També al final. La norma 13 que s'hi esmenta és la dels 30 blocs. El PvP, les zones i els horaris els controla el
+      // mod Pau i Treva; aquí hi ha el que el mod no pot impedir.
+      {
+        title: "MineUAB Create",
+        intro: "Al Create hi valen totes les normes d'aquesta pàgina, menys les que parlen del pacte de les estrelles, els crèdits i el món de recursos, que només existeixen a mineuab. A més, hi ha aquestes:",
+        rules: [
+          "Els mods que porta el modpack es poden fer servir tots, també el minimapa amb coves, els radars i RTS Building. No n'hi afegeixis cap que doni avantatge, com X-ray.",
+          "Fora dels claims hi ha PvP sempre: hi pots atacar i t'hi poden atacar. Dins dels claims només s'hi lluita en una guerra.",
+          "Una base només s'ataca amb una guerra declarada, a la zona en disputa i en l'horari de batalla. No busquis maneres d'entrar en un claim, ni amb naus, ni amb canons, ni amb màquines.",
+          "Fora d'una guerra, res de míssils, bombes ni fuites de radiació per destrossar el món o el que hagi fet algú, encara que no sigui dins d'un claim.",
+          "Entre països no cal deixar els 30 blocs de la norma 13, perquè les fronteres es poden tocar. Però no encerclis ningú per deixar-lo sense sortida.",
+          "Fes que les màquines s'aturin quan el magatzem és ple. Una pila de milers d'ítems a terra pot penjar el servidor, i l'staff la pot esborrar o aturar la màquina.",
+          "Al Create no hi ha /report. Si veus algú saltant-se les normes, escriu a l'staff pel Discord.",
         ],
       },
     ],
@@ -702,100 +717,168 @@ const ca = {
   faq: {
     title: "Preguntes freqüents",
     subtitle: "Tot el que necessites saber per començar a jugar.",
-    items: [
+    index: "Índex",
+    groups: [
       {
-        q: "Cal ser de la UAB per jugar?",
-        a: "No. mineuab va néixer a l'Autònoma, però el servidor és obert a tothom, siguis o no de la UAB.",
+        id: "general",
+        title: "Els dos servidors",
+        items: [
+          {
+            q: "Quina diferència hi ha entre mineuab i MineUAB Create?",
+            a: "mineuab és l'Autònoma bloc a bloc, amb Minecraft Java i sense mods. MineUAB Create és un altre món, amb màquines, trens, ciència i naus, i s'hi entra amb un modpack. Són dos servidors a part: el compte, la base i els diners d'un no passen a l'altre.",
+          },
+          {
+            q: "Cal ser de la UAB per jugar?",
+            a: "No. mineuab va néixer a l'Autònoma, però els dos servidors són oberts a tothom, siguis o no de la UAB.",
+          },
+          {
+            q: "Puc jugar des de Bedrock (mòbil, consola o Minecraft per a Windows)?",
+            a: "De moment no: els dos servidors només accepten Minecraft Java Edition. Si això canvia, ho anunciarem al Discord.",
+          },
+          {
+            q: "És gratuït?",
+            a: "Sí. Entrar i jugar a qualsevol dels dos servidors no costa res.",
+          },
+          {
+            q: "Com em registro?",
+            a: "El primer cop que entris a cada servidor, crea el teu compte amb la primera ordre. Les altres vegades, inicia sessió amb la segona.",
+            code: ["/register <contrasenya> <contrasenya>", "/login <contrasenya>"],
+          },
+          {
+            q: "He oblidat la contrasenya. Què faig?",
+            a: "Escriu a l'staff pel Discord i t'ajudaran a recuperar el compte.",
+          },
+          {
+            q: "He vist algú fent trampes. Com ho denuncio?",
+            a: "A mineuab, escriu aquesta ordre amb el nom del jugador i què ha passat: l'staff ho rep a l'instant amb el lloc exacte. Al Create no hi ha aquesta ordre: escriu a l'staff pel Discord, amb captures o un vídeo si en tens. No responguis pel teu compte.",
+            code: ["/report <jugador> <què ha passat>"],
+            link: { href: "/normes", label: "Llegir les normes" },
+          },
+          {
+            q: "On m'assabento dels esdeveniments?",
+            a: "Els anunciem al Discord i a l'Instagram. El Discord és també on trobaràs la resta de la comunitat.",
+            link: { href: "/#xarxes", label: "Veure les xarxes" },
+          },
+          {
+            q: "És un projecte oficial de la UAB?",
+            a: "Encara no. És un projecte fet per estudiants i estem treballant perquè algun dia sigui oficial.",
+          },
+        ],
       },
       {
-        q: "Com entro al servidor?",
-        a: "Obre Minecraft Java Edition, ves a Multijugador i afegeix un servidor amb aquesta adreça:",
-        extra: "address",
-        link: { href: "/#com-entrar", label: "Veure tots els passos" },
+        id: "mineuab",
+        title: "mineuab",
+        items: [
+          {
+            q: "Com entro al servidor?",
+            a: "Obre Minecraft Java Edition, ves a Multijugador i afegeix un servidor amb aquesta adreça:",
+            extra: "address",
+            link: { href: "/#com-entrar", label: "Veure tots els passos" },
+          },
+          {
+            q: "Quina versió de Minecraft necessito?",
+            a: "Minecraft Java Edition, a la mateixa versió que el servidor:",
+            extra: "version",
+          },
+          {
+            q: "Què són els crèdits?",
+            a: "La moneda del servidor. Tothom comença amb 60, com un curs sencer, i en guanyes jugant: amb la beca, passant llista cada dia (/diari), amb els assoliments o venent a la botiga. Els pots gastar a la botiga i a les subhastes, o enviar-los a altres jugadors.",
+            link: { href: "/ranquing", label: "Veure el rànquing" },
+          },
+          {
+            q: "Acabo d'entrar. Per on començo?",
+            a: "Escriu aquesta ordre i et guiarem pels primers passos: triar la carrera, protegir la teva base, passar llista per cobrar crèdits i anar a minar. Si els fas tots, t'emportes un premi en crèdits.",
+            code: ["/tutorial"],
+          },
+          // "Una setmana" són els dies-entre-canvis de plugins/MineUABCarreres/config.yml al servidor.
+          {
+            q: "Com trio la meva carrera?",
+            a: "Escriu aquesta ordre i tria-la al menú: el tag de la teva carrera sortirà al xat i al tab. Si t'equivoques, la pots tornar a canviar al cap d'una setmana.",
+            code: ["/carrera"],
+          },
+          // El premi és premi.ordres de plugins/MineUABDiscord/config.yml al servidor.
+          {
+            q: "Com vinculo el meu compte de Discord?",
+            a: "Escriu aquesta ordre al joc: et donarà un codi de 4 xifres. Envia'l per missatge privat al bot de MineUAB a Discord i ja estarà. A partir d'aquí, la carrera va a la par entre el joc i Discord, i si a Discord tens el rol de la UAB surts com a UAB (o com a Convidat si ets d'una altra universitat). La primera vegada et regalem 50 crèdits.",
+            code: ["/discord link"],
+          },
+          {
+            q: "On és el meu perfil de jugador?",
+            a: "Cada jugador té un carnet a la web, amb la skin en 3D, la carrera, els crèdits i les estadístiques. Dins del joc, la primera ordre et dona l'enllaç; també el pots buscar a Jugadors. Si no vols sortir a la web, fes servir la segona ordre (i /perfil public per tornar-hi).",
+            code: ["/perfil", "/perfil privat"],
+            link: { href: "/jugadors", label: "Veure els jugadors" },
+          },
+          {
+            q: "On puc minar sense destrossar el món?",
+            a: "Al món de recursos: escriu la primera ordre i hi apareixeràs en un lloc a l'atzar. Mina i explora tant com vulguis, perquè l'1 de cada mes es torna a generar de zero. Per això no hi deixis res: allà no es poden fer homes ni claims. Per tornar, la segona ordre.",
+            code: ["/recursos", "/spawn"],
+          },
+          {
+            q: "Em poden matar o robar?",
+            a: "Només si tu vols. Lluitar, quedar-se el botí i atacar bases només es pot fer entre jugadors que han signat el pacte de les estrelles, i mai més enllà del que permeten les estrelles de tots dos. Si no el signes, ningú no et pot fer mal ni entrar a la teva base. Això sí, el que deixis fora d'un claim no està protegit.",
+            code: ["/estrelles"],
+            link: { href: "/estrelles", label: "Com funciona el pacte" },
+          },
+          {
+            q: "Puc fer servir mods, shaders o paquets de textures?",
+            a: "Sí als que només canvien l'aspecte o milloren el rendiment, com shaders, paquets de textures o Sodium. No als que donen avantatge sobre la resta, com X-ray o hacks. En cas de dubte, pregunta a l'staff.",
+            link: { href: "/normes", label: "Llegir les normes" },
+          },
+        ],
       },
       {
-        q: "Quina versió de Minecraft necessito?",
-        a: "Minecraft Java Edition, a la mateixa versió que el servidor:",
-        extra: "version",
-      },
-      {
-        q: "Puc jugar des de Bedrock (mòbil, consola o Minecraft per a Windows)?",
-        a: "De moment no: el servidor només accepta Minecraft Java Edition. Si això canvia, ho anunciarem al Discord.",
-      },
-      {
-        q: "És gratuït?",
-        a: "Sí. Entrar i jugar al servidor no costa res.",
-      },
-      {
-        q: "Què són els crèdits?",
-        a: "La moneda del servidor. Tothom comença amb 60, com un curs sencer, i en guanyes jugant: amb la beca, passant llista cada dia (/diari), amb els assoliments o venent a la botiga. Els pots gastar a la botiga i a les subhastes, o enviar-los a altres jugadors.",
-        link: { href: "/ranquing", label: "Veure el rànquing" },
-      },
-      {
-        q: "Com em registro?",
-        a: "El primer cop que entris, crea el teu compte amb la primera ordre. Les altres vegades, inicia sessió amb la segona.",
-        code: ["/register <contrasenya> <contrasenya>", "/login <contrasenya>"],
-      },
-      {
-        q: "Acabo d'entrar. Per on començo?",
-        a: "Escriu aquesta ordre i et guiarem pels primers passos: triar la carrera, protegir la teva base, passar llista per cobrar crèdits i anar a minar. Si els fas tots, t'emportes un premi en crèdits.",
-        code: ["/tutorial"],
-      },
-      // "Una setmana" són els dies-entre-canvis de plugins/MineUABCarreres/config.yml al servidor.
-      {
-        q: "Com trio la meva carrera?",
-        a: "Escriu aquesta ordre i tria-la al menú: el tag de la teva carrera sortirà al xat i al tab. Si t'equivoques, la pots tornar a canviar al cap d'una setmana.",
-        code: ["/carrera"],
-      },
-      // El premi és premi.ordres de plugins/MineUABDiscord/config.yml al servidor.
-      {
-        q: "Com vinculo el meu compte de Discord?",
-        a: "Escriu aquesta ordre al joc: et donarà un codi de 4 xifres. Envia'l per missatge privat al bot de MineUAB a Discord i ja estarà. A partir d'aquí, la carrera va a la par entre el joc i Discord, i si a Discord tens el rol de la UAB surts com a UAB (o com a Convidat si ets d'una altra universitat). La primera vegada et regalem 50 crèdits.",
-        code: ["/discord link"],
-      },
-      {
-        q: "On és el meu perfil de jugador?",
-        a: "Cada jugador té un carnet a la web, amb la skin en 3D, la carrera, els crèdits i les estadístiques. Dins del joc, la primera ordre et dona l'enllaç; també el pots buscar a Jugadors. Si no vols sortir a la web, fes servir la segona ordre (i /perfil public per tornar-hi).",
-        code: ["/perfil", "/perfil privat"],
-        link: { href: "/jugadors", label: "Veure els jugadors" },
-      },
-      {
-        q: "On puc minar sense destrossar el món?",
-        a: "Al món de recursos: escriu la primera ordre i hi apareixeràs en un lloc a l'atzar. Mina i explora tant com vulguis, perquè l'1 de cada mes es torna a generar de zero. Per això no hi deixis res: allà no es poden fer homes ni claims. Per tornar, la segona ordre.",
-        code: ["/recursos", "/spawn"],
-      },
-      {
-        q: "Em poden matar o robar?",
-        a: "Només si tu vols. Lluitar, quedar-se el botí i atacar bases només es pot fer entre jugadors que han signat el pacte de les estrelles, i mai més enllà del que permeten les estrelles de tots dos. Si no el signes, ningú no et pot fer mal ni entrar a la teva base. Això sí, el que deixis fora d'un claim no està protegit.",
-        code: ["/estrelles"],
-        link: { href: "/estrelles", label: "Com funciona el pacte" },
-      },
-      {
-        q: "He oblidat la contrasenya. Què faig?",
-        a: "Escriu a l'staff pel Discord i t'ajudaran a recuperar el compte.",
-      },
-      {
-        q: "Puc fer servir mods, shaders o paquets de textures?",
-        a: "Sí als que només canvien l'aspecte o milloren el rendiment, com shaders, paquets de textures o Sodium. No als que donen avantatge sobre la resta, com X-ray o hacks. En cas de dubte, pregunta a l'staff.",
-        link: { href: "/normes", label: "Llegir les normes" },
-      },
-      {
-        q: "On m'assabento dels esdeveniments?",
-        a: "Els anunciem al Discord i a l'Instagram. El Discord és també on trobaràs la resta de la comunitat.",
-        link: { href: "/#xarxes", label: "Veure les xarxes" },
-      },
-      {
-        q: "És un projecte oficial de la UAB?",
-        a: "Encara no. És un projecte fet per estudiants i estem treballant perquè algun dia sigui oficial.",
-      },
-      {
-        q: "He vist algú fent trampes. Com ho denuncio?",
-        a: "Dins del joc, escriu aquesta ordre amb el nom del jugador i què ha passat: l'staff ho rep a l'instant amb el lloc exacte. Si tens captures o un vídeo, envia'ls també pel Discord. No responguis pel teu compte.",
-        code: ["/report <jugador> <què ha passat>"],
-        link: { href: "/normes", label: "Llegir les normes" },
+        id: "create",
+        title: "MineUAB Create",
+        items: [
+          {
+            q: "Com entro a MineUAB Create?",
+            a: "Instal·la l'app de Modrinth i baixa el nostre instal·lador, que hi posa Minecraft, els mods i el servidor. No cal saber cap adreça.",
+            link: { href: "/create#com-entrar", label: "Veure tots els passos" },
+          },
+          {
+            q: "El modpack no arrenca. Què faig?",
+            a: "Tanca el joc, torna a baixar l'instal·lador i obre'l: hi posa els fitxers que falten o que han canviat, sense tocar el mapa. Si continua igual, envia'ns una captura de l'error pel Discord.",
+            link: { href: "/create#baixades", label: "Anar a les baixades" },
+          },
+          {
+            q: "El joc va lent o es tanca sol. Què faig?",
+            a: "Mira quanta RAM té: Modrinth App en posa 2 GB per defecte i en calen 4 o més. Si comença bé i empitjora al cap d'unes hores, dona-n'hi més o abaixa la distància de visió.",
+          },
+          {
+            q: "Com poso al dia el modpack?",
+            a: "Quan surt una versió nova ho anunciem al Discord. Torna a baixar l'instal·lador i obre'l: posa al dia el perfil que ja tens i et conserva el mapa i els controls.",
+            link: { href: "/create#baixades", label: "Anar a les baixades" },
+          },
+          {
+            q: "Hi puc afegir mods?",
+            a: "Sí, si només milloren el rendiment o l'aspecte. Els que ja porta el modpack es poden fer servir tots, també el minimapa amb coves i els radars.",
+            link: { href: "/normes#normes-9", label: "Llegir les normes del Create" },
+          },
+          // Les dades surten del servidor del Create: els 500 chunks, de config/openpartiesandclaims-server.toml, i els
+          // horaris i terminis de les guerres, de config/pauitreva-server.toml. Si canvien allà, canvieu-les aquí i en castellà.
+          {
+            q: "Com protegeixo la meva base?",
+            a: "Posa't al chunk que vols protegir i escriu la primera ordre. La segona el deixa lliure. En pots tenir fins a 500. El que quedi fora d'un claim no està protegit.",
+            code: ["/claim", "/unclaim"],
+          },
+          {
+            q: "Em poden matar o robar al Create?",
+            a: "Fora dels claims, sí: hi ha PvP sempre, i el que hi deixis ho pot agafar qualsevol. Dins del teu territori només hi poden lluitar els enemics d'una guerra declarada. Si et desconnectes enmig d'un combat, mors.",
+            link: { href: "/normes#normes-9", label: "Llegir les normes del Create" },
+          },
+          {
+            q: "Com funcionen els països i les guerres?",
+            a: "Funda un país amb aquesta ordre o amb la tecla N. Des d'allà mateix fas aliances i declares guerres. Una guerra té 24 hores de preparació i dura 7 dies com a màxim. Només s'hi lluita de dilluns a divendres de 18 a 23 h i els caps de setmana de 12 a 23 h.",
+            code: ["/nacio funda <sigla> <nom>"],
+          },
+          {
+            q: "On són les meves coses quan em moro?",
+            a: "En una tomba, al lloc on has mort, i només la pots trencar tu. L'obituari que et queda a l'inventari diu on és.",
+          },
+        ],
       },
     ],
-    // Només surt si WHITELIST_ENABLED és true, com a segona pregunta.
+    // Només surt si WHITELIST_ENABLED és true, com a primera pregunta de mineuab.
     whitelistItem: {
       q: "Em diu que no soc a la whitelist. Què faig?",
       a: "Per entrar has de ser a la whitelist. Envia un correu des del teu correu de la UAB amb el teu nom de Minecraft i t'hi afegirem tan aviat com puguem.",
@@ -838,7 +921,7 @@ const ca = {
     loader: "NeoForge",
     modCount: "Mods",
     version: "Versió",
-    cardNote: "Ja porta el servidor afegit: no cal saber cap adreça. El mateix programa també el posa al dia quan surt una versió nova, sense tocar el mapa ni els controls.",
+    cardNote: "Ja porta el servidor afegit: no cal saber cap adreça. Quan surti una versió nova, torna'l a baixar i posarà al dia el perfil, sense tocar el mapa ni els controls.",
     cardCta: "Uneix-te al Discord",
     downloadTitle: "Baixa l'instal·lador",
     downloadFor: "Per a {os}",
@@ -876,7 +959,7 @@ const ca = {
       },
       {
         title: "Entra al servidor",
-        body: "Inicia el modpack i ves a Multijugador: MineUAB Create ja és a la llista. El primer cop, crea el teu compte; les altres vegades, només cal iniciar sessió. Quan surti una versió nova, torna a obrir l'instal·lador: posa al dia el perfil sense tocar res teu.",
+        body: "Inicia el modpack i ves a Multijugador: MineUAB Create ja és a la llista. El primer cop, crea el teu compte; les altres vegades, només cal iniciar sessió. Quan surti una versió nova, torna a baixar l'instal·lador i obre'l: posa al dia el perfil sense tocar res teu.",
         code: ["/register <contrasenya> <contrasenya>", "/login <contrasenya>"],
       },
     ],
@@ -1525,7 +1608,7 @@ const es: Translations = {
     subtitle: "Unas pocas normas para que todo el mundo esté a gusto.",
     index: "Índice",
     sanctionsTitle: "Sanciones",
-    note: "Las normas pueden cambiar a medida que el servidor crezca. Si cambian, lo avisaremos en Discord. Última actualización: octubre de 2026.",
+    note: "Las normas pueden cambiar a medida que el servidor crezca. Si cambian, lo avisaremos en Discord. Última actualización: diciembre de 2026.",
     sections: [
       {
         title: "Respeto y convivencia",
@@ -1601,6 +1684,19 @@ const es: Translations = {
           "Nada de enlaces sospechosos, estafas ni regalos falsos («Nitro gratis», regalos de Steam…). Si te llega uno, no lo abras y avisa al staff.",
           "En los canales de voz, nada de ruidos molestos, música por el micro ni abusar de la soundboard.",
           "También hay que cumplir las condiciones del servicio y las normas de la comunidad de Discord.",
+        ],
+      },
+      {
+        title: "MineUAB Create",
+        intro: "En el Create valen todas las normas de esta página, menos las que hablan del pacto de las estrellas, los créditos y el mundo de recursos, que solo existen en mineuab. Además, hay estas:",
+        rules: [
+          "Los mods que trae el modpack se pueden usar todos, también el minimapa con cuevas, los radares y RTS Building. No añadas ninguno que dé ventaja, como X-ray.",
+          "Fuera de los claims hay PvP siempre: puedes atacar y te pueden atacar. Dentro de los claims solo se lucha en una guerra.",
+          "Una base solo se ataca con una guerra declarada, en la zona en disputa y en el horario de batalla. No busques maneras de entrar en un claim, ni con naves, ni con cañones, ni con máquinas.",
+          "Fuera de una guerra, nada de misiles, bombas ni fugas de radiación para destrozar el mundo o lo que haya hecho alguien, aunque no esté dentro de un claim.",
+          "Entre países no hace falta dejar los 30 bloques de la norma 13, porque las fronteras se pueden tocar. Pero no rodees a nadie para dejarlo sin salida.",
+          "Haz que las máquinas se paren cuando el almacén está lleno. Una pila de miles de ítems en el suelo puede colgar el servidor, y el staff la puede borrar o parar la máquina.",
+          "En el Create no hay /report. Si ves a alguien saltándose las normas, escribe al staff por Discord.",
         ],
       },
     ],
@@ -1759,95 +1855,161 @@ const es: Translations = {
   faq: {
     title: "Preguntas frecuentes",
     subtitle: "Todo lo que necesitas saber para empezar a jugar.",
-    items: [
+    index: "Índice",
+    groups: [
       {
-        q: "¿Hace falta ser de la UAB para jugar?",
-        a: "No. mineuab nació en la Autónoma, pero el servidor está abierto a todo el mundo, seas o no de la UAB.",
+        id: "general",
+        title: "Los dos servidores",
+        items: [
+          {
+            q: "¿Qué diferencia hay entre mineuab y MineUAB Create?",
+            a: "mineuab es la Autónoma bloque a bloque, con Minecraft Java y sin mods. MineUAB Create es otro mundo, con máquinas, trenes, ciencia y naves, y se entra con un modpack. Son dos servidores aparte: la cuenta, la base y el dinero de uno no pasan al otro.",
+          },
+          {
+            q: "¿Hace falta ser de la UAB para jugar?",
+            a: "No. mineuab nació en la Autónoma, pero los dos servidores están abiertos a todo el mundo, seas o no de la UAB.",
+          },
+          {
+            q: "¿Puedo jugar desde Bedrock (móvil, consola o Minecraft para Windows)?",
+            a: "De momento no: los dos servidores solo aceptan Minecraft Java Edition. Si esto cambia, lo anunciaremos en Discord.",
+          },
+          {
+            q: "¿Es gratis?",
+            a: "Sí. Entrar y jugar en cualquiera de los dos servidores no cuesta nada.",
+          },
+          {
+            q: "¿Cómo me registro?",
+            a: "La primera vez que entres en cada servidor, crea tu cuenta con el primer comando. Las siguientes, inicia sesión con el segundo.",
+            code: ["/register <contraseña> <contraseña>", "/login <contraseña>"],
+          },
+          {
+            q: "He olvidado la contraseña. ¿Qué hago?",
+            a: "Escribe al staff por Discord y te ayudarán a recuperar la cuenta.",
+          },
+          {
+            q: "He visto a alguien haciendo trampas. ¿Cómo lo denuncio?",
+            a: "En mineuab, escribe este comando con el nombre del jugador y lo que ha pasado: el staff lo recibe al instante con el lugar exacto. En el Create no existe ese comando: escribe al staff por Discord, con capturas o un vídeo si tienes. No respondas por tu cuenta.",
+            code: ["/report <jugador> <lo que ha pasado>"],
+            link: { href: "/normes", label: "Leer las normas" },
+          },
+          {
+            q: "¿Dónde me entero de los eventos?",
+            a: "Los anunciamos en Discord y en Instagram. En Discord también encontrarás al resto de la comunidad.",
+            link: { href: "/#xarxes", label: "Ver las redes" },
+          },
+          {
+            q: "¿Es un proyecto oficial de la UAB?",
+            a: "Todavía no. Es un proyecto hecho por estudiantes y estamos trabajando para que algún día sea oficial.",
+          },
+        ],
       },
       {
-        q: "¿Cómo entro al servidor?",
-        a: "Abre Minecraft Java Edition, ve a Multijugador y añade un servidor con esta dirección:",
-        extra: "address",
-        link: { href: "/#com-entrar", label: "Ver todos los pasos" },
+        id: "mineuab",
+        title: "mineuab",
+        items: [
+          {
+            q: "¿Cómo entro al servidor?",
+            a: "Abre Minecraft Java Edition, ve a Multijugador y añade un servidor con esta dirección:",
+            extra: "address",
+            link: { href: "/#com-entrar", label: "Ver todos los pasos" },
+          },
+          {
+            q: "¿Qué versión de Minecraft necesito?",
+            a: "Minecraft Java Edition, en la misma versión que el servidor:",
+            extra: "version",
+          },
+          {
+            q: "¿Qué son los créditos?",
+            a: "La moneda del servidor. Todo el mundo empieza con 60, como un curso entero, y ganas más jugando: con la beca, pasando lista cada día (/diari), con los logros o vendiendo en la tienda. Puedes gastarlos en la tienda y en las subastas, o enviarlos a otros jugadores.",
+            link: { href: "/ranquing", label: "Ver el ranking" },
+          },
+          {
+            q: "Acabo de entrar. ¿Por dónde empiezo?",
+            a: "Escribe este comando y te guiaremos por los primeros pasos: elegir la carrera, proteger tu base, pasar lista para cobrar créditos e ir a minar. Si los haces todos, te llevas un premio en créditos.",
+            code: ["/tutorial"],
+          },
+          {
+            q: "¿Cómo elijo mi carrera?",
+            a: "Escribe este comando y elígela en el menú: la etiqueta de tu carrera saldrá en el chat y en el tab. Si te equivocas, puedes volver a cambiarla al cabo de una semana.",
+            code: ["/carrera"],
+          },
+          {
+            q: "¿Cómo vinculo mi cuenta de Discord?",
+            a: "Escribe este comando en el juego: te dará un código de 4 cifras. Envíalo por mensaje privado al bot de MineUAB en Discord y listo. A partir de ahí, la carrera va a la par entre el juego y Discord, y si en Discord tienes el rol de la UAB sales como UAB (o con la etiqueta «Convidat», invitado, si eres de otra universidad). La primera vez te regalamos 50 créditos.",
+            code: ["/discord link"],
+          },
+          {
+            q: "¿Dónde está mi perfil de jugador?",
+            a: "Cada jugador tiene un carnet en la web, con la skin en 3D, la carrera, los créditos y las estadísticas. Dentro del juego, el primer comando te da el enlace; también lo puedes buscar en Jugadores. Si no quieres salir en la web, usa el segundo comando (y /perfil public para volver).",
+            code: ["/perfil", "/perfil privat"],
+            link: { href: "/jugadors", label: "Ver los jugadores" },
+          },
+          {
+            q: "¿Dónde puedo minar sin destrozar el mundo?",
+            a: "En el mundo de recursos: escribe el primer comando y aparecerás en un lugar al azar. Mina y explora todo lo que quieras, porque el día 1 de cada mes se vuelve a generar desde cero. Por eso no dejes nada allí: no se pueden hacer homes ni claims. Para volver, el segundo comando.",
+            code: ["/recursos", "/spawn"],
+          },
+          {
+            q: "¿Me pueden matar o robar?",
+            a: "Solo si tú quieres. Luchar, quedarse el botín y atacar bases solo se puede hacer entre jugadores que han firmado el pacto de las estrellas, y nunca más allá de lo que permiten las estrellas de los dos. Si no lo firmas, nadie te puede hacer daño ni entrar en tu base. Eso sí, lo que dejes fuera de un claim no está protegido.",
+            code: ["/estrelles"],
+            link: { href: "/estrelles", label: "Cómo funciona el pacto" },
+          },
+          {
+            q: "¿Puedo usar mods, shaders o paquetes de texturas?",
+            a: "Sí a los que solo cambian el aspecto o mejoran el rendimiento, como shaders, paquetes de texturas o Sodium. No a los que dan ventaja sobre el resto, como X-ray o hacks. Si tienes dudas, pregunta al staff.",
+            link: { href: "/normes", label: "Leer las normas" },
+          },
+        ],
       },
       {
-        q: "¿Qué versión de Minecraft necesito?",
-        a: "Minecraft Java Edition, en la misma versión que el servidor:",
-        extra: "version",
-      },
-      {
-        q: "¿Puedo jugar desde Bedrock (móvil, consola o Minecraft para Windows)?",
-        a: "De momento no: el servidor solo acepta Minecraft Java Edition. Si esto cambia, lo anunciaremos en Discord.",
-      },
-      {
-        q: "¿Es gratis?",
-        a: "Sí. Entrar y jugar en el servidor no cuesta nada.",
-      },
-      {
-        q: "¿Qué son los créditos?",
-        a: "La moneda del servidor. Todo el mundo empieza con 60, como un curso entero, y ganas más jugando: con la beca, pasando lista cada día (/diari), con los logros o vendiendo en la tienda. Puedes gastarlos en la tienda y en las subastas, o enviarlos a otros jugadores.",
-        link: { href: "/ranquing", label: "Ver el ranking" },
-      },
-      {
-        q: "¿Cómo me registro?",
-        a: "La primera vez que entres, crea tu cuenta con el primer comando. Las siguientes, inicia sesión con el segundo.",
-        code: ["/register <contraseña> <contraseña>", "/login <contraseña>"],
-      },
-      {
-        q: "Acabo de entrar. ¿Por dónde empiezo?",
-        a: "Escribe este comando y te guiaremos por los primeros pasos: elegir la carrera, proteger tu base, pasar lista para cobrar créditos e ir a minar. Si los haces todos, te llevas un premio en créditos.",
-        code: ["/tutorial"],
-      },
-      {
-        q: "¿Cómo elijo mi carrera?",
-        a: "Escribe este comando y elígela en el menú: la etiqueta de tu carrera saldrá en el chat y en el tab. Si te equivocas, puedes volver a cambiarla al cabo de una semana.",
-        code: ["/carrera"],
-      },
-      {
-        q: "¿Cómo vinculo mi cuenta de Discord?",
-        a: "Escribe este comando en el juego: te dará un código de 4 cifras. Envíalo por mensaje privado al bot de MineUAB en Discord y listo. A partir de ahí, la carrera va a la par entre el juego y Discord, y si en Discord tienes el rol de la UAB sales como UAB (o con la etiqueta «Convidat», invitado, si eres de otra universidad). La primera vez te regalamos 50 créditos.",
-        code: ["/discord link"],
-      },
-      {
-        q: "¿Dónde está mi perfil de jugador?",
-        a: "Cada jugador tiene un carnet en la web, con la skin en 3D, la carrera, los créditos y las estadísticas. Dentro del juego, el primer comando te da el enlace; también lo puedes buscar en Jugadores. Si no quieres salir en la web, usa el segundo comando (y /perfil public para volver).",
-        code: ["/perfil", "/perfil privat"],
-        link: { href: "/jugadors", label: "Ver los jugadores" },
-      },
-      {
-        q: "¿Dónde puedo minar sin destrozar el mundo?",
-        a: "En el mundo de recursos: escribe el primer comando y aparecerás en un lugar al azar. Mina y explora todo lo que quieras, porque el día 1 de cada mes se vuelve a generar desde cero. Por eso no dejes nada allí: no se pueden hacer homes ni claims. Para volver, el segundo comando.",
-        code: ["/recursos", "/spawn"],
-      },
-      {
-        q: "¿Me pueden matar o robar?",
-        a: "Solo si tú quieres. Luchar, quedarse el botín y atacar bases solo se puede hacer entre jugadores que han firmado el pacto de las estrellas, y nunca más allá de lo que permiten las estrellas de los dos. Si no lo firmas, nadie te puede hacer daño ni entrar en tu base. Eso sí, lo que dejes fuera de un claim no está protegido.",
-        code: ["/estrelles"],
-        link: { href: "/estrelles", label: "Cómo funciona el pacto" },
-      },
-      {
-        q: "He olvidado la contraseña. ¿Qué hago?",
-        a: "Escribe al staff por Discord y te ayudarán a recuperar la cuenta.",
-      },
-      {
-        q: "¿Puedo usar mods, shaders o paquetes de texturas?",
-        a: "Sí a los que solo cambian el aspecto o mejoran el rendimiento, como shaders, paquetes de texturas o Sodium. No a los que dan ventaja sobre el resto, como X-ray o hacks. Si tienes dudas, pregunta al staff.",
-        link: { href: "/normes", label: "Leer las normas" },
-      },
-      {
-        q: "¿Dónde me entero de los eventos?",
-        a: "Los anunciamos en Discord y en Instagram. En Discord también encontrarás al resto de la comunidad.",
-        link: { href: "/#xarxes", label: "Ver las redes" },
-      },
-      {
-        q: "¿Es un proyecto oficial de la UAB?",
-        a: "Todavía no. Es un proyecto hecho por estudiantes y estamos trabajando para que algún día sea oficial.",
-      },
-      {
-        q: "He visto a alguien haciendo trampas. ¿Cómo lo denuncio?",
-        a: "Dentro del juego, escribe este comando con el nombre del jugador y lo que ha pasado: el staff lo recibe al instante con el lugar exacto. Si tienes capturas o un vídeo, envíalos también por Discord. No respondas por tu cuenta.",
-        code: ["/report <jugador> <lo que ha pasado>"],
-        link: { href: "/normes", label: "Leer las normas" },
+        id: "create",
+        title: "MineUAB Create",
+        items: [
+          {
+            q: "¿Cómo entro a MineUAB Create?",
+            a: "Instala la app de Modrinth y descarga nuestro instalador, que añade Minecraft, los mods y el servidor. No hace falta saber ninguna dirección.",
+            link: { href: "/create#com-entrar", label: "Ver todos los pasos" },
+          },
+          {
+            q: "El modpack no arranca. ¿Qué hago?",
+            a: "Cierra el juego, vuelve a descargar el instalador y ábrelo: añade los archivos que faltan o que han cambiado, sin tocar el mapa. Si sigue igual, envíanos una captura del error por Discord.",
+            link: { href: "/create#baixades", label: "Ir a las descargas" },
+          },
+          {
+            q: "El juego va lento o se cierra solo. ¿Qué hago?",
+            a: "Mira cuánta RAM tiene: Modrinth App pone 2 GB por defecto y hacen falta 4 o más. Si empieza bien y empeora al cabo de unas horas, dale más o baja la distancia de visión.",
+          },
+          {
+            q: "¿Cómo actualizo el modpack?",
+            a: "Cuando sale una versión nueva lo anunciamos en Discord. Vuelve a descargar el instalador y ábrelo: actualiza el perfil que ya tienes y conserva tu mapa y tus controles.",
+            link: { href: "/create#baixades", label: "Ir a las descargas" },
+          },
+          {
+            q: "¿Puedo añadir mods?",
+            a: "Sí, si solo mejoran el rendimiento o el aspecto. Los que ya trae el modpack se pueden usar todos, también el minimapa con cuevas y los radares.",
+            link: { href: "/normes#normes-9", label: "Leer las normas del Create" },
+          },
+          {
+            q: "¿Cómo protejo mi base?",
+            a: "Ponte en el chunk que quieres proteger y escribe el primer comando. El segundo lo deja libre. Puedes tener hasta 500. Lo que quede fuera de un claim no está protegido.",
+            code: ["/claim", "/unclaim"],
+          },
+          {
+            q: "¿Me pueden matar o robar en el Create?",
+            a: "Fuera de los claims, sí: hay PvP siempre, y lo que dejes ahí lo puede coger cualquiera. Dentro de tu territorio solo pueden luchar los enemigos de una guerra declarada. Si te desconectas en pleno combate, mueres.",
+            link: { href: "/normes#normes-9", label: "Leer las normas del Create" },
+          },
+          {
+            q: "¿Cómo funcionan los países y las guerras?",
+            a: "Funda un país con este comando o con la tecla N. Desde ahí mismo haces alianzas y declaras guerras. Una guerra tiene 24 horas de preparación y dura 7 días como máximo. Solo se lucha de lunes a viernes de 18 a 23 h y los fines de semana de 12 a 23 h.",
+            code: ["/nacio funda <sigla> <nombre>"],
+          },
+          {
+            q: "¿Dónde están mis cosas cuando muero?",
+            a: "En una tumba, en el lugar donde has muerto, y solo la puedes romper tú. El obituario que te queda en el inventario dice dónde está.",
+          },
+        ],
       },
     ],
     whitelistItem: {
@@ -1890,7 +2052,7 @@ const es: Translations = {
     loader: "NeoForge",
     modCount: "Mods",
     version: "Versión",
-    cardNote: "Ya lleva el servidor añadido: no hace falta saber ninguna dirección. El mismo programa también lo actualiza cuando sale una versión nueva, sin tocar el mapa ni los controles.",
+    cardNote: "Ya lleva el servidor añadido: no hace falta saber ninguna dirección. Cuando salga una versión nueva, vuelve a descargarlo y actualizará el perfil, sin tocar el mapa ni los controles.",
     cardCta: "Únete al Discord",
     downloadTitle: "Descarga el instalador",
     downloadFor: "Para {os}",
@@ -1928,7 +2090,7 @@ const es: Translations = {
       },
       {
         title: "Entra en el servidor",
-        body: "Inicia el modpack y ve a Multijugador: MineUAB Create ya está en la lista. La primera vez, crea tu cuenta; las demás, solo tienes que iniciar sesión. Cuando salga una versión nueva, vuelve a abrir el instalador: actualiza el perfil sin tocar nada tuyo.",
+        body: "Inicia el modpack y ve a Multijugador: MineUAB Create ya está en la lista. La primera vez, crea tu cuenta; las demás, solo tienes que iniciar sesión. Cuando salga una versión nueva, vuelve a descargar el instalador y ábrelo: actualiza el perfil sin tocar nada tuyo.",
         code: ["/register <contraseña> <contraseña>", "/login <contraseña>"],
       },
     ],

@@ -8,6 +8,8 @@ import { ArrowIcon, PixelStarIcon } from "@/components/icons";
 
 interface RuleSection {
   title: string;
+  /** Text d'abans de les normes de la secció. */
+  intro?: string;
   rules: readonly string[];
   /** Pàgina que ho explica més a fons, al final de la secció. */
   link?: { label: string; title: string; href: string };
@@ -70,6 +72,7 @@ export default function RulesContent() {
                 <h2 className="border-b-2 border-ink pb-3 font-display text-3xl font-extrabold">
                   {section.title}
                 </h2>
+                {section.intro && <p className="pt-5 text-lg leading-relaxed text-ink-700">{section.intro}</p>}
                 <ol start={firstNumber[i]}>
                   {section.rules.map((rule, j) => (
                     <li
