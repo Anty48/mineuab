@@ -849,7 +849,7 @@ const ca = {
       linux: "Obre'l amb un terminal: sh MineUAB-Create-Linux.sh",
     },
     joinTitle: "Com entrar-hi",
-    joinSubtitle: "Cinc passos i ja hi ets. Els mods es descarreguen sols.",
+    joinSubtitle: "Sis passos i ja hi ets. Els mods es descarreguen sols.",
     steps: [
       {
         title: "Instal·la l'app de Modrinth",
@@ -864,6 +864,10 @@ const ca = {
       {
         title: "Obre'l i clica «Instal·la»",
         body: "S'obrirà Modrinth App amb el modpack: accepta i espera que acabi. Instal·la sola Minecraft, NeoForge i tots els mods.",
+      },
+      {
+        title: "Dona-li 4 GB de RAM o més",
+        body: "A Modrinth App, obre la configuració de la instància i ves a l'apartat de Java i memòria. Per defecte en posa 2, que no és suficient.",
       },
       {
         title: "Uneix-te al Discord",
@@ -1897,7 +1901,7 @@ const es: Translations = {
       linux: "Ábrelo con un terminal: sh MineUAB-Create-Linux.sh",
     },
     joinTitle: "Cómo entrar",
-    joinSubtitle: "Cinco pasos y ya estás dentro. Los mods se descargan solos.",
+    joinSubtitle: "Seis pasos y ya estás dentro. Los mods se descargan solos.",
     steps: [
       {
         title: "Instala la app de Modrinth",
@@ -1912,6 +1916,10 @@ const es: Translations = {
       {
         title: "Ábrelo y pulsa «Instal·la»",
         body: "Se abrirá Modrinth App con el modpack: acepta y espera a que termine. Instala sola Minecraft, NeoForge y todos los mods.",
+      },
+      {
+        title: "Dale 4 GB de RAM o más",
+        body: "En Modrinth App, abre la configuración de la instancia y ve al apartado de Java y memoria. Por defecto pone 2, que no es suficiente.",
       },
       {
         title: "Únete al Discord",
