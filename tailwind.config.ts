@@ -77,13 +77,8 @@ const config: Config = {
           "0%, 100%": { opacity: "1" },
           "50%": { opacity: "0.25" },
         },
-        // Dos engranatges iguals que encaixen: el segon comença mitja dent girat i va al revés.
         cog: {
           to: { transform: "rotate(360deg)" },
-        },
-        "cog-rev": {
-          from: { transform: "rotate(22.5deg)" },
-          to: { transform: "rotate(-337.5deg)" },
         },
         // La cinta transportadora: les ratlles avancen el que fa un tram (24 px).
         belt: {
@@ -92,8 +87,6 @@ const config: Config = {
       },
       animation: {
         blink: "blink 1.4s steps(2, jump-none) infinite",
-        cog: "cog 16s linear infinite",
-        "cog-rev": "cog-rev 16s linear infinite",
         "cog-fast": "cog 3s linear infinite",
         belt: "belt 0.8s linear infinite",
       },

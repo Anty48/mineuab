@@ -1,7 +1,9 @@
 "use client";
 
+import Image from "next/image";
 import Link from "@/i18n/LocaleLink";
 import { useLanguage } from "@/i18n/LanguageProvider";
+import { PHOTOS } from "@/lib/gallery";
 import { DISCORD_URL, MODRINTH_APP_URL } from "@/lib/links";
 // La genera MineUAB-Create/scripts/fes_llista_web.py a partir de mods-lock.json.
 import modpack from "@/lib/createModpack.json";
@@ -53,26 +55,19 @@ export default function CreateContent() {
       <div aria-hidden className="belt" />
 
       <section className="pb-20 pt-14 md:pb-28 md:pt-20">
-        <div className="container-page grid gap-14 lg:grid-cols-[1fr_minmax(0,27rem)]">
-          <div>
-            <SectionHeading title={t("create.howTitle")} subtitle={t("create.howSubtitle")} />
-            {/* Al costat de la fitxa, entre 1024 i 1279 px, dues columnes queden massa estretes. */}
-            <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-1 xl:grid-cols-2">
-              {points.map((p) => (
-                <li key={p.title} className="border-2 border-ink bg-paper-50 p-6">
-                  <h3 className="flex items-center gap-3 font-display text-xl font-bold">
-                    <PixelCogIcon size={16} className="shrink-0 text-brand-500" />
-                    {p.title}
-                  </h3>
-                  <p className="mt-2 leading-relaxed text-ink-600">{p.body}</p>
-                </li>
-              ))}
-            </ul>
-          </div>
-
-          <div>
-            <ModpackCard className="mx-auto lg:sticky lg:top-28" />
-          </div>
+        <div className="container-page">
+          <SectionHeading title={t("create.howTitle")} subtitle={t("create.howSubtitle")} />
+          <ul className="mt-10 grid gap-5 sm:grid-cols-2">
+            {points.map((p) => (
+              <li key={p.title} className="border-2 border-ink bg-paper-50 p-6">
+                <h3 className="flex items-center gap-3 font-display text-xl font-bold">
+                  <PixelCogIcon size={16} className="shrink-0 text-brand-500" />
+                  {p.title}
+                </h3>
+                <p className="mt-2 leading-relaxed text-ink-600">{p.body}</p>
+              </li>
+            ))}
+          </ul>
         </div>
       </section>
 
@@ -253,36 +248,57 @@ export default function CreateContent() {
   );
 }
 
-/** Capçalera de /create: el mot «CREATE» en píxels sobre andesita, amb dos engranatges que encaixen. */
+/** Capçalera de /create: una foto del servidor de banda a banda i, a sobre, la fitxa amb les baixades. */
 function CreateHero() {
   const { t } = useLanguage();
 
   return (
-    <header className="relative isolate overflow-hidden bg-andesite-900 text-paper">
-      {/* Dos engranatges iguals de 224 px que giren al revés l'un de l'altre; el segon comença mitja
-          dent girat. Les dents són més amples que els buits i no poden encaixar de debò: a 168 px en
-          diagonal les puntes es creuen sense tocar-se en cap moment de la volta. */}
-      <div aria-hidden className="absolute -right-32 -top-24 -z-10 hidden h-[392px] w-[392px] lg:block xl:-right-12">
-        <PixelCogIcon size={224} className="absolute left-0 top-0 animate-cog text-andesite-700" />
-        <PixelCogIcon size={224} className="absolute left-[168px] top-[168px] animate-cog-rev text-brass-500" />
-      </div>
-
-      <div className="container-page pb-12 pt-12 md:pb-16 md:pt-20">
-        <p className="eyebrow text-brass-300">
-          <Link href="/" className="hover:underline">
-            mineuab
-          </Link>
-          <span aria-hidden className="text-paper/30">
-            /
-          </span>
-          {t("nav.createShort")}
-        </p>
-        {/* 65 quadrets d'ample: a 325, 455 i 585 px cada quadret fa 5, 7 i 9 px. */}
-        <h1 className="mt-6">
-          <span className="sr-only">{t("create.title")}</span>
-          <CreateWordmark size={325} className="h-auto max-w-full text-white md:w-[455px] lg:w-[585px]" />
-        </h1>
-        <p className="mt-6 max-w-2xl text-pretty text-lg text-paper/75 md:text-xl">{t("create.subtitle")}</p>
+    <header className="relative isolate overflow-hidden bg-ink text-white">
+      <Image
+        src={PHOTOS.baseCreate}
+        alt=""
+        fill
+        priority
+        quality={85}
+        placeholder="blur"
+        sizes="100vw"
+        className="-z-20 object-cover object-[60%_50%]"
+      />
+      <div
+        aria-hidden
+        className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/50 to-ink/35 lg:bg-gradient-to-r lg:from-ink/75 lg:via-ink/20 lg:to-transparent"
+      />
+      <div className="container-page grid gap-12 pb-14 pt-12 lg:grid-cols-[1fr_minmax(0,25rem)] lg:pt-10">
+        <div className="flex flex-col justify-between gap-16">
+          <div>
+            <p className="eyebrow text-white">
+              <Link href="/" className="hover:underline">
+                mineuab
+              </Link>
+              <span aria-hidden className="text-white/50">
+                /
+              </span>
+              {t("nav.createShort")}
+            </p>
+            {/* 65 quadrets d'ample: a 325 i 455 px cada quadret fa 5 i 7 px. */}
+            <h1 className="mt-6">
+              <span className="sr-only">{t("create.title")}</span>
+              <CreateWordmark
+                size={325}
+                className="h-auto max-w-full [filter:drop-shadow(4px_4px_0_#131a16)] md:w-[455px]"
+              />
+            </h1>
+          </div>
+          <div>
+            <p className="max-w-lg text-balance font-display text-4xl font-extrabold leading-[1.05] tracking-tight md:text-5xl">
+              {t("create.heroLead")} <span className="text-brand-300">{t("create.heroAccent")}</span>
+            </p>
+            <p className="mt-4 max-w-md text-pretty text-lg text-white/85">
+              {t("create.heroNote", { count: modpack.mods.length })}
+            </p>
+          </div>
+        </div>
+        <ModpackCard heading="h2" className="mx-auto lg:mx-0" />
       </div>
     </header>
   );

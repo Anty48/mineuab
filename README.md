@@ -39,7 +39,7 @@ npm start
 - `/normes`: normes del servidor, amb un índex al costat. **Provisionals** fins que tinguem les definitives.
 - `/faq`: preguntes freqüents, en tres grups (els dos servidors, mineuab i el Create).
 - `/historia`: la nostra història, com una línia del temps.
-- `/create`: la beta tancada de **MineUAB Create**, el servidor amb el mod Create: com funciona, com entrar-hi amb el modpack (sense mostrar l'adreça del servidor) i la llista de mods per grups. Només hi posem el que ja està confirmat.
+- `/create`: **MineUAB Create**, el servidor amb el mod Create, obert a tothom des de la 1.0: la fitxa amb les baixades de l'instal·lador, com funciona, com entrar-hi amb el modpack (sense mostrar l'adreça del servidor) i la llista de mods per grups. Només hi posem el que ja està confirmat.
 
 L'avís de "projecte no oficial" surt com a franja a dalt de totes les pàgines.
 

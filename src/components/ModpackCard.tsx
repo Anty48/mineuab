@@ -7,7 +7,14 @@ import { CREATE_DOWNLOADS, DISCORD_URL } from "@/lib/links";
 import { DiscordIcon, PixelCogIcon } from "./icons";
 
 /** La fitxa del modpack, com el carnet de jugador de l'inici però sense adreça: el servidor ja ve dins. */
-export default function ModpackCard({ className = "" }: { className?: string }) {
+export default function ModpackCard({
+  className = "",
+  heading: Heading = "h3",
+}: {
+  className?: string;
+  /** El nivell del títol: "h2" si la fitxa no és dins de cap secció amb títol. */
+  heading?: "h2" | "h3";
+}) {
   const { t } = useLanguage();
   const rows = [
     { label: t("create.minecraft"), value: modpack.minecraft },
@@ -21,7 +28,7 @@ export default function ModpackCard({ className = "" }: { className?: string }) 
       <div className="flex items-center justify-between gap-4 border-b-2 border-ink bg-brand-600 px-5 py-4 text-white">
         <div>
           <p className="font-pixel text-[11px] uppercase text-brand-100">{t("create.cardTag")}</p>
-          <h3 className="mt-1 font-display text-2xl font-extrabold">{t("create.title")}</h3>
+          <Heading className="mt-1 font-display text-2xl font-extrabold">{t("create.title")}</Heading>
         </div>
         {/* Gira quan passes el ratolí per la fitxa. */}
         <PixelCogIcon size={48} className="shrink-0 group-hover:animate-cog-fast" />

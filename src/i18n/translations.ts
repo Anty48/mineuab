@@ -891,8 +891,9 @@ const ca = {
   // La llista de mods surt de src/lib/createModpack.json; aquí només hi ha el text de cada grup.
   create: {
     title: "MineUAB Create",
-    subtitle:
-      "El nou servidor de mineuab amb el mod Create: màquines, trens, ciència i molt més. Obert a tothom: baixa l'instal·lador i entra.",
+    heroLead: "Màquines, trens i ciència.",
+    heroAccent: "Obert a tothom",
+    heroNote: "{count} mods que s'instal·len sols, amb el servidor ja afegit.",
     howTitle: "Com funciona",
     howSubtitle:
       "No cal instal·lar res a mà ni saber cap adreça: t'ho donem tot preparat.",
@@ -2022,8 +2023,9 @@ const es: Translations = {
   },
   create: {
     title: "MineUAB Create",
-    subtitle:
-      "El nuevo servidor de mineuab con el mod Create: máquinas, trenes, ciencia y mucho más. Abierto a todos: descarga el instalador y entra.",
+    heroLead: "Máquinas, trenes y ciencia.",
+    heroAccent: "Abierto a todos",
+    heroNote: "{count} mods que se instalan solos, con el servidor ya añadido.",
     howTitle: "Cómo funciona",
     howSubtitle:
       "No hace falta instalar nada a mano ni saber ninguna dirección: te lo damos todo preparado.",
