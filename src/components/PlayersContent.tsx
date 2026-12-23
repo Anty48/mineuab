@@ -133,7 +133,7 @@ export default function PlayersContent() {
             <>
               <div className="mt-10 flex flex-wrap items-end justify-between gap-4 border-b-2 border-ink pb-4">
                 <p className="font-display text-2xl font-extrabold" aria-live="polite">
-                  {t("players.count", { count: filtered.length })}
+                  {t(filtered.length === 1 ? "players.countOne" : "players.count", { count: filtered.length })}
                 </p>
                 <p className="flex items-center gap-2 font-pixel text-[11px] uppercase text-ink-600">
                   <span aria-hidden className={`h-2 w-2 ${list.online > 0 ? "animate-blink bg-brand-500" : "bg-ink/30"}`} />

@@ -88,7 +88,8 @@ export default function Footer() {
 
       <div className="border-t border-paper/15">
         <div className="container-page flex flex-col gap-2 py-6 text-xs text-paper/60 sm:flex-row sm:justify-between">
-          <p>
+          {/* El HTML porta l'any en què es va publicar: després de Cap d'Any no coincideix amb el del navegador. */}
+          <p suppressHydrationWarning>
             © {year} mineuab · {t("footer.mojang")}
           </p>
           <p className="flex flex-wrap gap-x-4 gap-y-1">

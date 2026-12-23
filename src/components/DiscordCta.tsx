@@ -4,8 +4,16 @@ import { useLanguage } from "@/i18n/LanguageProvider";
 import { DISCORD_URL } from "@/lib/links";
 import { DiscordIcon, GrassBlockIcon } from "./icons";
 
-/** Bloc final de les pàgines interiors: una frase curta i el botó de Discord. */
-export default function DiscordCta({ title, body }: { title: string; body: string }) {
+/** Bloc final de les pàgines interiors: una frase curta i el botó de Discord, amb un altre botó al davant si cal. */
+export default function DiscordCta({
+  title,
+  body,
+  action,
+}: {
+  title: string;
+  body: string;
+  action?: { href: string; label: string };
+}) {
   const { t } = useLanguage();
 
   return (
@@ -20,15 +28,22 @@ export default function DiscordCta({ title, body }: { title: string; body: strin
             <h2 className="text-balance font-display text-3xl font-extrabold md:text-4xl">{title}</h2>
             <p className="mt-3 max-w-xl text-pretty text-lg font-medium">{body}</p>
           </div>
-          <a
-            href={DISCORD_URL}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-secondary shrink-0 self-start px-6 py-3 text-base md:self-auto"
-          >
-            <DiscordIcon size={20} />
-            {t("hero.ctaDiscord")}
-          </a>
+          <div className="flex shrink-0 flex-col gap-4 self-start md:self-auto">
+            {action && (
+              <a href={action.href} className="btn-secondary px-6 py-3 text-base">
+                {action.label}
+              </a>
+            )}
+            <a
+              href={DISCORD_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-secondary px-6 py-3 text-base"
+            >
+              <DiscordIcon size={20} />
+              {t("hero.ctaDiscord")}
+            </a>
+          </div>
         </div>
       </div>
     </section>

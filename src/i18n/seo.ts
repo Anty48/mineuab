@@ -167,6 +167,37 @@ function alternates(locale: Locale, path: string): Metadata["alternates"] {
   };
 }
 
+/**
+ * El que es veu quan algú comparteix l'enllaç (Discord, WhatsApp...). Next no barreja openGraph i twitter amb els
+ * del layout, sinó que els substitueix: cada pàgina els ha de portar sencers.
+ */
+function shareMetadata(locale: Locale, title: string, description: string): Metadata {
+  return {
+    openGraph: {
+      type: "website",
+      siteName: "mineuab",
+      locale: locale === "ca" ? "ca_ES" : "es_ES",
+      alternateLocale: [locale === "ca" ? "es_ES" : "ca_ES"],
+      title,
+      description,
+      images: [
+        {
+          url: "/assets/og.jpg",
+          width: 1200,
+          height: 630,
+          alt: locale === "ca" ? "La plaça cívica de mineuab" : "La plaza cívica de mineuab",
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title,
+      description,
+      images: ["/assets/og.jpg"],
+    },
+  };
+}
+
 /** Les metadades comunes de totes les pàgines d'un idioma. */
 export function rootMetadata(locale: Locale): Metadata {
   return {
@@ -184,28 +215,7 @@ export function rootMetadata(locale: Locale): Metadata {
       ],
       apple: "/apple-touch-icon.png",
     },
-    openGraph: {
-      type: "website",
-      siteName: "mineuab",
-      locale: locale === "ca" ? "ca_ES" : "es_ES",
-      alternateLocale: [locale === "ca" ? "es_ES" : "ca_ES"],
-      title: TITLE[locale],
-      description: DESCRIPTION[locale],
-      images: [
-        {
-          url: "/assets/og.jpg",
-          width: 1200,
-          height: 630,
-          alt: locale === "ca" ? "La plaça cívica de mineuab" : "La plaza cívica de mineuab",
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: TITLE[locale],
-      description: DESCRIPTION[locale],
-      images: ["/assets/og.jpg"],
-    },
+    ...shareMetadata(locale, TITLE[locale], DESCRIPTION[locale]),
   };
 }
 
@@ -224,16 +234,23 @@ export function organizationJsonLd(locale: Locale) {
 }
 
 export function pageMetadata(locale: Locale, path: PagePath): Metadata {
-  return { ...PAGES[path][locale], alternates: alternates(locale, path) };
+  const text: PageText = PAGES[path][locale];
+  return {
+    ...text,
+    ...shareMetadata(locale, text.title ?? TITLE[locale], text.description ?? DESCRIPTION[locale]),
+    alternates: alternates(locale, path),
+  };
 }
 
 export function playerMetadata(locale: Locale, name: string): Metadata {
+  const description =
+    locale === "ca"
+      ? `El carnet de jugador de ${name} a mineuab: skin, carrera, crèdits i estadístiques del servidor.`
+      : `El carnet de jugador de ${name} en mineuab: skin, carrera, créditos y estadísticas del servidor.`;
   return {
     title: name,
-    description:
-      locale === "ca"
-        ? `El carnet de jugador de ${name} a mineuab: skin, carrera, crèdits i estadístiques del servidor.`
-        : `El carnet de jugador de ${name} en mineuab: skin, carrera, créditos y estadísticas del servidor.`,
+    description,
+    ...shareMetadata(locale, name, description),
     alternates: alternates(locale, `/jugador/${encodeURIComponent(name)}`),
   };
 }

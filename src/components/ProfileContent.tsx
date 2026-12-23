@@ -404,7 +404,7 @@ function Highlights({ profile }: { profile: Profile }) {
                 {minecraftName(h.id, locale)}
               </p>
               <p className="mt-auto pt-3 text-ink-600">
-                {t(`profile.highlights.${h.key}.detail`, { count: fmt.format(h.count) })}
+                {t(`profile.highlights.${h.key}.${h.count === 1 ? "detailOne" : "detail"}`, { count: fmt.format(h.count) })}
               </p>
             </li>
           ))}
@@ -476,7 +476,7 @@ function Trivia({ counters }: { counters: Record<string, number> }) {
           {items.map((key) => (
             <li key={key} className="flex items-baseline gap-3 border-b-2 border-ink/15 py-3">
               <span className="font-mono text-lg font-bold tabular-nums">{fmt.format(counters[key])}</span>
-              <span className="text-ink-600">{t(`profile.trivia.${key}`)}</span>
+              <span className="text-ink-600">{t(`profile.${counters[key] === 1 ? "triviaOne" : "trivia"}.${key}`)}</span>
             </li>
           ))}
         </ul>

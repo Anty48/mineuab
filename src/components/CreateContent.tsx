@@ -244,7 +244,11 @@ export default function CreateContent() {
         </div>
       </section>
 
-      <DiscordCta title={t("create.ctaTitle")} body={t("create.ctaBody")} />
+      <DiscordCta
+        title={t("create.ctaTitle")}
+        body={t("create.ctaBody")}
+        action={{ href: "#baixades", label: t("create.downloadTitle") }}
+      />
     </>
   );
 }

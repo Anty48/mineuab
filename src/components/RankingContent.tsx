@@ -75,7 +75,11 @@ export default function RankingContent() {
               <li key={way.title} className="block-card flex flex-col p-6">
                 <h3 className="font-display text-xl font-bold">{way.title}</h3>
                 <p className="mt-2 leading-relaxed text-ink-600">{way.body}</p>
-                {way.command && <code className="code-line mt-auto w-fit pt-2">{way.command}</code>}
+                {way.command && (
+                  <div className="mt-auto pt-4">
+                    <code className="code-line w-fit">{way.command}</code>
+                  </div>
+                )}
               </li>
             ))}
           </ul>
@@ -119,7 +123,7 @@ function LiveTag({ ranking }: { ranking: Ranking | null | "loading" }) {
 function Board({ ranking }: { ranking: Ranking }) {
   const { t, locale } = useLanguage();
   const number = new Intl.NumberFormat(locale === "ca" ? "ca-ES" : "es-ES", { maximumFractionDigits: 2 });
-  const amount = (n: number) => t("ranking.amount", { amount: number.format(n) });
+  const amount = (n: number) => t(n === 1 ? "ranking.amountOne" : "ranking.amount", { amount: number.format(n) });
 
   if (ranking.top.length === 0) {
     return <p className="mt-8 text-lg text-ink-600">{t("ranking.empty")}</p>;

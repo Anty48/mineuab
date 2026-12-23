@@ -23,7 +23,8 @@ export default function PageHeader({
           </span>
           {crumb}
         </p>
-        <h1 className="mt-3 max-w-3xl text-balance font-display text-5xl font-extrabold leading-[0.95] tracking-tight md:text-7xl">
+        {/* Al mòbil la mida surt de l'amplada perquè hi càpiguen les paraules llargues. */}
+        <h1 className="mt-3 max-w-3xl text-balance break-words font-display text-[min(3rem,11vw)] font-extrabold leading-[0.95] tracking-tight md:text-7xl">
           {title}
         </h1>
         {subtitle && (

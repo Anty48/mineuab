@@ -1,6 +1,7 @@
 "use client";
 
-import { useEffect, useMemo, useState, type CSSProperties, type ReactNode } from "react";
+import { useEffect, useMemo, useState, type CSSProperties, type MouseEvent, type ReactNode } from "react";
+import { flushSync } from "react-dom";
 import { useLanguage } from "@/i18n/LanguageProvider";
 import { timeAgo } from "@/lib/useProfiles";
 import {
@@ -60,6 +61,12 @@ export default function RecipesContent() {
 
   const shown = filter === "all" ? recipes : recipes.filter((r) => stationOf(r) === filter);
 
+  // Un ingredient pot enllaçar a una recepta que el filtre amaga: es mostren totes abans que el navegador hi salti.
+  const revealLinked = (e: MouseEvent) => {
+    const link = (e.target as Element).closest("a");
+    if (link && !document.getElementById(link.hash.slice(1))) flushSync(() => setFilter("all"));
+  };
+
   return (
     <>
       <PageHeader
@@ -112,7 +119,7 @@ export default function RecipesContent() {
                 </div>
               )}
 
-              <ul className="mt-10 grid gap-8 lg:grid-cols-2">
+              <ul onClick={revealLinked} className="mt-10 grid gap-8 lg:grid-cols-2">
                 {shown.map((r) => (
                   <li key={r.id}>
                     <RecipeCard recipe={r} book={book} sources={sources} />
@@ -253,7 +260,7 @@ function RecipeGui({ recipe, book, sources }: { recipe: Recipe; book: RecipeBook
           {slot(recipe.addition)}
         </div>
       );
-      note = t("recipes.levels", { levels: recipe.levels });
+      note = t(recipe.levels === 1 ? "recipes.levelsOne" : "recipes.levels", { levels: recipe.levels });
       break;
   }
 
