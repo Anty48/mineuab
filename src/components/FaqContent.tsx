@@ -44,8 +44,6 @@ export default function FaqContent() {
       ? { ...g, items: [raw<FaqItem>("faq.whitelistItem"), ...g.items] }
       : g,
   );
-  // La numeració continua entre grups, com a les normes.
-  const firstNumber = groups.map((_, i) => 1 + groups.slice(0, i).reduce((n, g) => n + g.items.length, 0));
 
   return (
     <>
@@ -66,7 +64,7 @@ export default function FaqContent() {
         subtitle={t("faq.subtitle")}
       />
 
-      <section className="py-16 md:py-24">
+      <section className="pb-16 pt-8 md:pb-24 md:pt-10">
         <div className="container-page grid gap-12 lg:grid-cols-[17rem_1fr] lg:gap-16">
           <nav aria-label={t("faq.index")} className="lg:sticky lg:top-28 lg:self-start">
             <p className="eyebrow">{t("faq.index")}</p>
@@ -85,15 +83,12 @@ export default function FaqContent() {
           </nav>
 
           <div className="space-y-14">
-            {groups.map((group, i) => (
+            {groups.map((group) => (
               <section key={group.id} id={group.id}>
                 <h2 className="border-b-2 border-ink pb-3 font-display text-3xl font-extrabold">{group.title}</h2>
-                {group.items.map((item, j) => (
+                {group.items.map((item) => (
                   <details key={item.q} className="group border-b-2 border-ink">
                     <summary className="flex cursor-pointer list-none items-center gap-4 py-6 transition-colors hover:text-brand-600 sm:gap-6 [&::-webkit-details-marker]:hidden">
-                      <span aria-hidden className="w-8 shrink-0 font-pixel text-sm text-brand-600">
-                        {String(firstNumber[i] + j).padStart(2, "0")}
-                      </span>
                       <span className="flex-1 text-balance font-display text-xl font-bold md:text-2xl">
                         {item.q}
                       </span>
@@ -104,7 +99,7 @@ export default function FaqContent() {
                         <PlusIcon size={18} className="transition-transform group-open:rotate-45" />
                       </span>
                     </summary>
-                    <div className="pb-8 pl-12 pr-2 sm:pl-14 md:pr-16">
+                    <div className="pb-8 pr-2 md:pr-16">
                       <p className="text-lg leading-relaxed text-ink-700">{item.a}</p>
 
                       {item.code && (

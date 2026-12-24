@@ -13,7 +13,7 @@ export default function PageHeader({
 }) {
   return (
     <header className="bg-gradient-to-b from-paper-200/80 to-paper">
-      <div className="container-page pb-10 pt-12 md:pb-14 md:pt-20">
+      <div className="container-page pb-4 pt-10 md:pb-6 md:pt-14">
         <p className="eyebrow">
           <Link href="/" className="hover:underline">
             mineuab

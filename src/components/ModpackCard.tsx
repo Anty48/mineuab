@@ -27,7 +27,7 @@ export default function ModpackCard({
     <div className={`group w-full max-w-md border-2 border-ink bg-paper-50 text-ink shadow-block ${className}`}>
       <div className="flex items-center justify-between gap-4 border-b-2 border-ink bg-brand-600 px-5 py-4 text-white">
         <div>
-          <p className="font-pixel text-[11px] uppercase text-brand-100">{t("create.cardTag")}</p>
+          <p className="tag-label text-brand-100">{t("create.cardTag")}</p>
           <Heading className="mt-1 font-display text-2xl font-extrabold">{t("create.title")}</Heading>
         </div>
         {/* Gira quan passes el ratolí per la fitxa. */}
@@ -37,7 +37,7 @@ export default function ModpackCard({
       <div className="p-5">
         <p className="field-label">{t("create.status")}</p>
         <p className="mt-1 flex items-center gap-2.5 font-display text-2xl font-extrabold">
-          <span aria-hidden className="h-2.5 w-2.5 shrink-0 animate-blink bg-brand-500" />
+          <span aria-hidden className="h-2.5 w-2.5 shrink-0 bg-brand-500" />
           {t("create.statusValue")}
         </p>
 

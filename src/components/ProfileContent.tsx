@@ -73,7 +73,7 @@ export default function ProfileContent({ name }: { name: string }) {
           title={key === "unavailable" ? name : t(`profile.${key}Title`, { name })}
           subtitle={t(`profile.${key}Body`, { name })}
         />
-        <section className="py-16">
+        <section className="pb-16 pt-8 md:pt-10">
           <div className="container-page">
             <Link href="/jugadors" className="btn-primary">
               {t("profile.backToList")}
@@ -118,7 +118,7 @@ function ProfileView({ profile }: { profile: Profile }) {
                 {profile.badges.map((b) => (
                   <span
                     key={b.id}
-                    className={`border-2 border-ink px-3 py-1 font-pixel text-xs uppercase ${
+                    className={`border-2 border-ink px-3 py-1 tag-label ${
                       BADGE_STYLES[b.id] ?? "bg-paper-50 text-ink"
                     }`}
                   >
@@ -170,7 +170,7 @@ function ProfileView({ profile }: { profile: Profile }) {
       <section className="border-t-2 border-ink bg-brand-600 py-10 text-white">
         <div className="container-page flex flex-col gap-3 md:flex-row md:items-center md:justify-between">
           <p className="max-w-2xl text-pretty">{t("profile.itsYou")}</p>
-          <p className="shrink-0 font-pixel text-[10px] uppercase text-brand-100">
+          <p className="shrink-0 tag-label text-brand-100">
             {t("profile.updated", { time: timeAgo(profile.updated, locale) })}
           </p>
         </div>
@@ -182,10 +182,10 @@ function ProfileView({ profile }: { profile: Profile }) {
 function Presence({ profile }: { profile: Profile }) {
   const { t, locale } = useLanguage();
   return (
-    <p className="mt-5 flex items-center gap-2 font-pixel text-[11px] uppercase text-ink-600">
+    <p className="mt-5 flex items-center gap-2 tag-label text-ink-600">
       <span
         aria-hidden
-        className={`h-2.5 w-2.5 shrink-0 ${profile.online ? "animate-blink bg-brand-500" : "bg-ink/30"}`}
+        className={`h-2.5 w-2.5 shrink-0 ${profile.online ? "bg-brand-500" : "bg-ink/30"}`}
       />
       {profile.online
         ? t("profile.onlineNow")
@@ -230,7 +230,7 @@ function SkinStage({ profile }: { profile: Profile }) {
             <div className="grid h-full place-items-center pb-[16%]">
               <div className="flex flex-col items-center gap-4 text-center">
                 <PlayerHead size={96} className="border-2 border-ink" />
-                <p className="max-w-[16rem] font-pixel text-[11px] uppercase text-ink-700">{t("profile.noSkin")}</p>
+                <p className="max-w-[16rem] tag-label text-ink-700">{t("profile.noSkin")}</p>
               </div>
             </div>
           )}
@@ -252,7 +252,7 @@ function SkinStage({ profile }: { profile: Profile }) {
               </button>
             ))}
           </div>
-          <span className="font-pixel text-[10px] uppercase text-ink-500">{t("profile.dragHint")}</span>
+          <span className="field-label">{t("profile.dragHint")}</span>
         </figcaption>
       )}
     </figure>
@@ -283,15 +283,15 @@ function PlayerCard({ profile }: { profile: Profile }) {
   return (
     <div className="mt-8 border-2 border-ink bg-paper-50">
       <div className="flex items-center justify-between gap-4 border-b-2 border-ink bg-brand-600 px-5 py-3 text-white">
-        <p className="font-pixel text-[11px] uppercase">{t("profile.cardTag")}</p>
-        <p className="font-pixel text-[11px] uppercase text-brand-100">{t("profile.course", { course: course() })}</p>
+        <p className="tag-label">{t("profile.cardTag")}</p>
+        <p className="tag-label text-brand-100">{t("profile.course", { course: course() })}</p>
       </div>
       <div className="flex items-start gap-5 p-5">
         <PlayerHead src={profile.head} size={72} className="border-2 border-ink" />
         <dl className="grid min-w-0 flex-1 grid-cols-1 gap-x-6 gap-y-3 sm:grid-cols-2">
           {rows.map((r) => (
             <div key={r.label} className="flex min-w-0 flex-col-reverse">
-              <dt className="font-pixel text-[10px] uppercase text-ink-500">{r.label}</dt>
+              <dt className="field-label">{r.label}</dt>
               <dd className="truncate text-sm font-bold">{r.value}</dd>
             </div>
           ))}
@@ -317,7 +317,7 @@ function PactStrip({ stars }: { stars: number }) {
         <span className="sr-only">{t("profile.pactStars", { n: stars })}:</span>
         <span className="font-display text-lg font-extrabold leading-none">{level?.name}</span>
       </span>
-      <span className="flex items-center gap-2 font-pixel text-[10px] uppercase text-paper/60 transition-colors group-hover:text-paper">
+      <span className="flex items-center gap-2 tag-label text-paper/60 transition-colors group-hover:text-paper">
         {t("profile.pact")}
         <ArrowIcon size={14} className="transition-transform group-hover:translate-x-1" />
       </span>
@@ -339,7 +339,7 @@ function StatTile({
   return (
     <li className="block-card flex flex-col p-4 sm:p-5">
       <p className="break-all font-display text-2xl font-extrabold tabular-nums tracking-tight sm:text-4xl">{value}</p>
-      <p className="mt-1 font-pixel text-[10px] uppercase text-ink-500">{label}</p>
+      <p className="mt-1 field-label">{label}</p>
       {note &&
         (href ? (
           <Link href={href} className="mt-3 w-fit font-bold text-brand-600 underline-offset-4 hover:underline">
@@ -364,7 +364,7 @@ function AdvancementsTile({ done, total }: { done: number; total: number }) {
         {done}
         <span className="text-xl text-ink-500">/{total}</span>
       </p>
-      <p className="mt-1 font-pixel text-[10px] uppercase text-ink-500">{t("profile.stats.advancements")}</p>
+      <p className="mt-1 field-label">{t("profile.stats.advancements")}</p>
       <div
         role="meter"
         aria-label={t("profile.stats.advancements")}
@@ -397,7 +397,7 @@ function Highlights({ profile }: { profile: Profile }) {
         <ul className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
           {items.map((h) => (
             <li key={h.key} className="flex flex-col border-2 border-ink bg-paper p-5">
-              <p className="font-pixel text-[10px] uppercase text-brand-600">
+              <p className="tag-label text-brand-600">
                 {t(`profile.highlights.${h.key}.title`)}
               </p>
               <p className="mt-3 text-balance font-display text-2xl font-extrabold leading-tight">

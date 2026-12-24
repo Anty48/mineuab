@@ -33,7 +33,7 @@ export default function WhitelistRequest() {
     <form onSubmit={onSubmit} noValidate className="mt-4 max-w-md">
       <label
         htmlFor="whitelist-name"
-        className="font-pixel text-[10px] uppercase text-ink-500"
+        className="field-label"
       >
         {t("whitelist.nameLabel")}
       </label>

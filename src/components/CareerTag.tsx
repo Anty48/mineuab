@@ -13,14 +13,13 @@ function luminance(hex: string) {
 }
 
 /**
- * Si sobre aquest color es llegeix millor el text fosc (ink, #131a16) que el blanc: el que doni més contrast.
- * Amb els colors de Minecraft, com el vermell #FF5555, el blanc no arriba al 4,5:1.
+ * Si sobre aquest color es llegeix millor el text negre que el blanc: el que doni més contrast.
+ * Negre pur i no el fosc de la web (ink): així, amb qualsevol color, un dels dos passa del 4,5:1.
  */
 function isLight(hex: string) {
   const l = luminance(hex);
   if (l === null) return true;
-  const INK = 0.0094; // la lluminositat de #131a16
-  return (l + 0.05) / (INK + 0.05) > 1.05 / (l + 0.05);
+  return (l + 0.05) / 0.05 > 1.05 / (l + 0.05);
 }
 
 /**
@@ -43,8 +42,8 @@ export default function CareerTag({
     return (
       <span
         style={{ backgroundColor: color }}
-        className={`inline-flex items-center border-2 border-ink px-3 py-1 font-pixel text-xs uppercase ${
-          isLight(color) ? "text-ink" : "text-white"
+        className={`inline-flex items-center border-2 border-ink px-3 py-1 tag-label ${
+          isLight(color) ? "text-black" : "text-white"
         } ${className}`}
       >
         {career.name}

@@ -18,7 +18,7 @@ export default function LanguageToggle() {
     <div
       role="group"
       aria-label={t("nav.langLabel")}
-      className="inline-flex items-center border-2 border-ink bg-paper-50 font-pixel text-[11px]"
+      className="inline-flex items-center border-2 border-ink bg-paper-50 tag-label"
     >
       {OPTIONS.map((opt) => {
         const active = locale === opt.code;
@@ -36,7 +36,7 @@ export default function LanguageToggle() {
               e.currentTarget.search = window.location.search;
               e.currentTarget.hash = window.location.hash;
             }}
-            className={`px-2.5 py-1.5 transition-colors ${
+            className={`px-2 py-1.5 transition-colors min-[360px]:px-2.5 ${
               active ? "bg-ink text-paper" : "text-ink-600 hover:bg-paper-200 hover:text-ink"
             }`}
           >

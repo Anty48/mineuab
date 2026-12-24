@@ -34,7 +34,7 @@ export default function HowToJoin() {
   }
 
   return (
-    <section id="com-entrar" className="edge-bottom pb-20 pt-4 [--edge:#f4f1ea] md:pb-28 md:pt-8">
+    <section id="com-entrar" className="edge-bottom pb-20 pt-16 [--edge:#f4f1ea] md:pb-28 md:pt-24">
       <div className="container-page">
         <SectionHeading
           title={t("howToJoin.title")}

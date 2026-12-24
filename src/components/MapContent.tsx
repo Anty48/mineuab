@@ -13,7 +13,7 @@ export default function MapContent() {
     <>
       <PageHeader crumb={t("nav.map")} title={t("map.title")} subtitle={t("map.subtitle")} />
 
-      <section className="py-12 md:py-16">
+      <section className="pb-12 pt-8 md:pb-16 md:pt-10">
         <div className="container-page">
           <div className="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
             <p className="max-w-2xl text-pretty text-ink-600">{t("map.hint")}</p>

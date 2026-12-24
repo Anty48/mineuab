@@ -394,7 +394,7 @@ const ca = {
     },
     why: {
       title: "Per què ho fem",
-      body: "Perquè creiem que els videojocs són una eina brutal per crear comunitat. Volem que qualsevol persona trobi un lloc on fer amics, col·laborar i sentir-se part d'alguna cosa més gran.",
+      body: "Perquè trobàvem a faltar un lloc on la gent de l'Autònoma es pogués conèixer jugant. Ara treballem perquè algun dia sigui un projecte oficial de la universitat.",
     },
     open: {
       title: "Obert a tothom",
@@ -1543,7 +1543,7 @@ const es: Translations = {
     },
     why: {
       title: "Por qué lo hacemos",
-      body: "Porque creemos que los videojuegos son una herramienta brutal para crear comunidad. Queremos que cualquier persona encuentre un lugar donde hacer amigos, colaborar y sentirse parte de algo más grande.",
+      body: "Porque echábamos de menos un lugar donde la gente de la Autónoma pudiera conocerse jugando. Ahora trabajamos para que algún día sea un proyecto oficial de la universidad.",
     },
     open: {
       title: "Abierto a todos",

@@ -34,7 +34,7 @@ export default function RulesContent() {
         subtitle={t("rules.subtitle")}
       />
 
-      <section className="py-16 md:py-24">
+      <section className="pb-16 pt-8 md:pb-24 md:pt-10">
         <div className="container-page grid gap-12 lg:grid-cols-[17rem_1fr] lg:gap-16">
           {/* Índex enganxat al costat mentre llegeixes. */}
           <div className="lg:sticky lg:top-28 lg:self-start">
@@ -95,7 +95,7 @@ export default function RulesContent() {
                       <PixelStarIcon size={26} className="text-[#f2c94c]" />
                     </span>
                     <span className="flex-1">
-                      <span className="block font-pixel text-[10px] uppercase text-brand-600">
+                      <span className="block tag-label text-brand-600">
                         {section.link.label}
                       </span>
                       <span className="mt-1 block font-display text-xl font-extrabold">

@@ -11,9 +11,8 @@ export default function Hero() {
   const { t } = useLanguage();
 
   return (
-    <section className="relative isolate overflow-hidden">
-      {/* La plaça cívica de fons, amb un vel del color del paper que és més fort al centre, on va
-          el text, i es fon per sota amb la secció següent. La foto es veu igual pels dos costats.
+    <section className="edge-bottom isolate bg-ink text-white [--edge:#131a16]">
+      {/* La plaça cívica de fons, enfosquida com la foto de /create perquè es llegeixi el text.
           En pantalles de més de 1920 px no s'estira més (es veuria pixelada): els costats es fonen. */}
       <div
         aria-hidden
@@ -30,23 +29,16 @@ export default function Hero() {
           className="object-cover"
         />
       </div>
-      <div
-        aria-hidden
-        className="absolute inset-0 -z-10 bg-[radial-gradient(ellipse_65%_60%_at_50%_45%,rgb(244_241_234/0.92)_0%,rgb(244_241_234/0.72)_55%,rgb(244_241_234/0.35)_100%)]"
-      />
-      <div
-        aria-hidden
-        className="absolute inset-x-0 bottom-0 -z-10 h-48 bg-gradient-to-t from-paper via-paper/70 to-transparent"
-      />
+      <div aria-hidden className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/65 to-ink/65" />
 
-      <div className="container-page pb-28 pt-16 md:pb-36 md:pt-24 lg:pb-40 lg:pt-28">
+      <div className="container-page pb-16 pt-16 md:pb-20 md:pt-24 lg:pt-28">
         <div className="mx-auto flex max-w-2xl flex-col items-center text-center">
-          <p className="eyebrow justify-center">{t("hero.eyebrow")}</p>
+          <p className="eyebrow justify-center text-white">{t("hero.eyebrow")}</p>
           <h1 className="mt-4 text-balance font-display text-5xl font-extrabold leading-[0.98] tracking-tight sm:text-6xl lg:text-7xl">
             {t("hero.titleLead")}{" "}
-            <span className="whitespace-nowrap text-brand-500">{t("hero.titleAccent")}</span>
+            <span className="whitespace-nowrap text-brand-300">{t("hero.titleAccent")}</span>
           </h1>
-          <p className="mt-6 max-w-lg text-pretty text-lg text-ink-700 md:text-xl">
+          <p className="mt-6 max-w-lg text-pretty text-lg text-white/85 md:text-xl">
             {t("hero.subtitle")}
           </p>
 

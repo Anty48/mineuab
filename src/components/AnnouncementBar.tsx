@@ -9,7 +9,7 @@ export default function AnnouncementBar() {
   return (
     <aside aria-label={t("disclaimer.tag")} className="bg-terra-600 text-white">
       <div className="container-page flex items-center justify-center gap-3 py-2 text-center text-sm">
-        <span className="shrink-0 bg-white px-1.5 py-0.5 font-pixel text-[11px] uppercase leading-none text-terra-600">
+        <span className="shrink-0 bg-white px-1.5 py-0.5 tag-label text-terra-600">
           {t("disclaimer.tag")}
         </span>
         <p className="text-pretty">

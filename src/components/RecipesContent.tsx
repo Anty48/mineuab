@@ -75,13 +75,13 @@ export default function RecipesContent() {
         subtitle={t("recipes.subtitle")}
       />
 
-      <section className="py-16 md:py-24">
+      <section className="pb-16 pt-8 md:pb-24 md:pt-10">
         <div className="container-page">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-ink pb-4">
             <h2 className="font-display text-3xl font-extrabold md:text-4xl">{t("recipes.listTitle")}</h2>
             {book && book !== "loading" && (
-              <p className="flex items-center gap-2 font-pixel text-[11px] uppercase text-ink-600">
-                <span aria-hidden className="h-2 w-2 animate-blink bg-brand-500" />
+              <p className="flex items-center gap-2 tag-label text-ink-600">
+                <span aria-hidden className="h-2 w-2 bg-brand-500" />
                 {t("recipes.live")}
                 {book.updated && (
                   <span className="normal-case text-ink-500">
@@ -163,7 +163,7 @@ function RecipeCard({ recipe, book, sources }: { recipe: Recipe; book: RecipeBoo
       <header className="flex items-center gap-4 border-b-2 border-ink px-5 py-4">
         <ItemIcon item={result} size={48} />
         <div className="min-w-0">
-          <p className="font-pixel text-[11px] uppercase text-brand-600">{t(`recipes.stations.${stationOf(recipe)}`)}</p>
+          <p className="tag-label text-brand-600">{t(`recipes.stations.${stationOf(recipe)}`)}</p>
           <h3 className="text-balance font-display text-2xl font-bold leading-tight">{plainName(result, locale)}</h3>
         </div>
       </header>
@@ -271,7 +271,7 @@ function RecipeGui({ recipe, book, sources }: { recipe: Recipe; book: RecipeBook
         <ArrowIcon />
         {result}
       </div>
-      {note && <p className="mt-3 text-center font-pixel text-[11px] uppercase text-[#373737]">{note}</p>}
+      {note && <p className="mt-3 text-center tag-label text-[#373737]">{note}</p>}
     </div>
   );
 }

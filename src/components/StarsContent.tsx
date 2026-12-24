@@ -44,7 +44,7 @@ export default function StarsContent() {
       <PageHeader crumb={t("nav.stars")} title={t("stars.title")} subtitle={t("stars.subtitle")} />
 
       {/* La regla, que és tot el sistema. */}
-      <section className="py-16 md:py-24">
+      <section className="pb-16 pt-8 md:pb-24 md:pt-10">
         <div className="container-page grid items-start gap-12 lg:grid-cols-2 lg:gap-16">
           <div>
             {intro.map((p) => (
@@ -63,7 +63,7 @@ export default function StarsContent() {
             </p>
             <p className="mt-4 leading-relaxed text-paper/80">{t("stars.ruleBody")}</p>
             <div className="mt-6 border-t-2 border-paper/15 pt-5">
-              <p className="font-pixel text-[11px] uppercase text-brand-300">{t("stars.exampleLabel")}</p>
+              <p className="tag-label text-brand-300">{t("stars.exampleLabel")}</p>
               <p className="mt-2 leading-relaxed text-paper/80">{t("stars.example")}</p>
             </div>
           </div>
@@ -81,7 +81,7 @@ export default function StarsContent() {
               <li key={level.name} className="flex flex-col border-2 border-ink bg-paper-50">
                 <div className="flex items-center justify-between gap-3 bg-ink px-4 py-3">
                   <PactStars count={i} />
-                  <span className="font-pixel text-[10px] uppercase text-paper/60">
+                  <span className="tag-label text-paper/60">
                     {t("stars.level", { n: i })}
                   </span>
                 </div>
@@ -103,7 +103,7 @@ export default function StarsContent() {
           <div className="mt-10 grid gap-6 lg:grid-cols-2">
             {steps.map((step) => (
               <div key={step.label} className="flex flex-col border-2 border-ink bg-paper-50 p-6 md:p-8">
-                <p className="font-pixel text-[11px] uppercase text-brand-600">{step.label}</p>
+                <p className="tag-label text-brand-600">{step.label}</p>
                 <h3 className="mt-2 font-display text-2xl font-extrabold md:text-3xl">{step.title}</h3>
                 <p className="mt-3 text-lg leading-relaxed text-ink-700">{step.body}</p>
                 <ul className="mt-5 space-y-2">

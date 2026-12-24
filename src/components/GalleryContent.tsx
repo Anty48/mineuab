@@ -49,7 +49,7 @@ export default function GalleryContent() {
         subtitle={t("gallery.subtitle")}
       />
 
-      <section className="py-16 md:py-24">
+      <section className="pb-16 pt-8 md:pb-24 md:pt-10">
         <div className="container-page">
           <ul className="grid auto-rows-[16rem] gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {GALLERY.map((item, i) => (
@@ -72,10 +72,7 @@ export default function GalleryContent() {
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   {/* Etiqueta com la d'un museu. */}
-                  <span className="absolute bottom-3 left-3 flex items-center gap-2 border-2 border-ink bg-paper-50 px-2 py-1 font-pixel text-[11px] uppercase text-ink">
-                    <span aria-hidden className="text-brand-600">
-                      {String(i + 1).padStart(2, "0")}
-                    </span>
+                  <span className="absolute bottom-3 left-3 border-2 border-ink bg-paper-50 px-2 py-1 tag-label text-ink">
                     {caption(item.key)}
                   </span>
                 </button>
@@ -130,7 +127,7 @@ export default function GalleryContent() {
               />
               <figcaption className="mt-4 flex items-center gap-3 text-center text-lg font-semibold">
                 {caption(current.key)}
-                <span className="font-pixel text-xs text-brand-300">
+                <span className="tag-label text-brand-300">
                   {open + 1} / {GALLERY.length}
                 </span>
               </figcaption>

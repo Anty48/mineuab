@@ -21,7 +21,7 @@ export default function LegalContent({ page }: { page: "privacy" | "notice" }) {
         subtitle={t(`legal.${page}.subtitle`)}
       />
 
-      <section className="pb-20 pt-6 md:pb-28 md:pt-10">
+      <section className="pb-20 pt-8 md:pb-28 md:pt-10">
         <div className="container-page max-w-3xl">
           {sections.map((s) => (
             <div key={s.title} className="border-t-2 border-ink py-8">

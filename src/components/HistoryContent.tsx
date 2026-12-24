@@ -21,51 +21,53 @@ export default function HistoryContent() {
         subtitle={t("history.subtitle")}
       />
 
-      <section className="py-16 md:py-24">
+      <section className="pb-16 pt-8 md:pb-24 md:pt-10">
         <div className="container-page max-w-5xl">
           {/* Línia del temps: en pantalles amples, els capítols van alternant a banda i banda. */}
-          <ol className="relative">
+          <div className="relative">
             <span
               aria-hidden
               className="absolute bottom-0 left-4 top-0 w-0.5 -translate-x-1/2 bg-ink md:left-1/2"
             />
-            {chapters.map((c, i) => {
-              const last = i === chapters.length - 1;
-              const right = i % 2 === 1;
-              return (
-                <li
-                  key={i}
-                  className="relative grid grid-cols-[2rem_1fr] gap-6 pb-12 last:pb-0 md:grid-cols-2 md:gap-20 md:[&:not(:first-child)]:-mt-16"
-                >
-                  <span
-                    aria-hidden
-                    className={`absolute left-4 top-7 h-5 w-5 -translate-x-1/2 border-2 border-ink md:left-1/2 ${
-                      last ? "bg-brand-500" : "bg-paper-50"
-                    }`}
-                  />
-                  <div className={`col-start-2 ${right ? "md:col-start-2" : "md:col-start-1"}`}>
-                    <div
-                      className={`border-2 border-ink p-6 ${
-                        last ? "bg-ink text-paper" : "bg-paper-50"
+            <ol>
+              {chapters.map((c, i) => {
+                const last = i === chapters.length - 1;
+                const right = i % 2 === 1;
+                return (
+                  <li
+                    key={i}
+                    className="relative grid grid-cols-[2rem_1fr] gap-6 pb-12 last:pb-0 md:grid-cols-2 md:gap-20 md:-mt-16 md:first:mt-0"
+                  >
+                    <span
+                      aria-hidden
+                      className={`absolute left-4 top-7 h-5 w-5 -translate-x-1/2 border-2 border-ink md:left-1/2 ${
+                        last ? "bg-brand-500" : "bg-paper-50"
                       }`}
-                    >
-                      <p
-                        className={`font-pixel text-[11px] uppercase ${
-                          last ? "text-brand-300" : "text-brand-600"
+                    />
+                    <div className={`col-start-2 ${right ? "md:col-start-2" : "md:col-start-1"}`}>
+                      <div
+                        className={`border-2 border-ink p-6 ${
+                          last ? "bg-ink text-paper" : "bg-paper-50"
                         }`}
                       >
-                        {t("history.chapter", { n: i + 1 })}
-                      </p>
-                      <h2 className="mt-2 font-display text-2xl font-extrabold">{c.title}</h2>
-                      <p className={`mt-2 leading-relaxed ${last ? "text-paper/80" : "text-ink-600"}`}>
-                        {c.body}
-                      </p>
+                        <p
+                          className={`tag-label ${
+                            last ? "text-brand-300" : "text-brand-600"
+                          }`}
+                        >
+                          {t("history.chapter", { n: i + 1 })}
+                        </p>
+                        <h2 className="mt-2 font-display text-2xl font-extrabold">{c.title}</h2>
+                        <p className={`mt-2 leading-relaxed ${last ? "text-paper/80" : "text-ink-600"}`}>
+                          {c.body}
+                        </p>
+                      </div>
                     </div>
-                  </div>
-                </li>
-              );
-            })}
-          </ol>
+                  </li>
+                );
+              })}
+            </ol>
+          </div>
         </div>
       </section>
 

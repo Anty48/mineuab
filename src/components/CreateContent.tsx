@@ -161,7 +161,7 @@ export default function CreateContent() {
                 <section key={g.id} className="mb-6 break-inside-avoid border-2 border-ink bg-paper-50">
                   <header className="flex items-baseline justify-between gap-4 border-b-2 border-ink px-5 py-4">
                     <h3 className="font-display text-2xl font-extrabold">{g.title}</h3>
-                    <span className="font-pixel text-xs text-brand-600">{mods.length}</span>
+                    <span className="tag-label text-brand-600">{mods.length}</span>
                   </header>
                   <div className="p-5">
                     {g.body && <p className="mb-4 leading-relaxed text-ink-600">{g.body}</p>}
@@ -172,10 +172,10 @@ export default function CreateContent() {
                             {m.own && <PixelStarIcon size={18} className="shrink-0 text-brass-500" />}
                             {m.name}
                             {m.own && (
-                              <span className="font-pixel text-[9px] uppercase opacity-70">{t("create.ownTag")}</span>
+                              <span className="tag-label opacity-70">{t("create.ownTag")}</span>
                             )}
                             {(m.optional || m.serverOnly) && (
-                              <span className="font-pixel text-[9px] uppercase opacity-70">
+                              <span className="tag-label opacity-70">
                                 {t(m.optional ? "create.optional" : "create.serverOnly")}
                               </span>
                             )}
@@ -266,7 +266,7 @@ function CreateHero() {
       />
       <div
         aria-hidden
-        className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/50 to-ink/35 lg:bg-gradient-to-r lg:from-ink/75 lg:via-ink/20 lg:to-transparent"
+        className="absolute inset-0 -z-10 bg-gradient-to-t from-ink via-ink/75 to-ink/60 lg:bg-gradient-to-r lg:from-ink/75 lg:via-ink/20 lg:to-transparent"
       />
       <div className="container-page grid gap-12 pb-14 pt-12 lg:grid-cols-[1fr_minmax(0,25rem)] lg:pt-10">
         <div className="flex flex-col justify-between gap-16">

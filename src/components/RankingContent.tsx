@@ -47,7 +47,7 @@ export default function RankingContent() {
         subtitle={t("ranking.subtitle")}
       />
 
-      <section className="py-16 md:py-24">
+      <section className="pb-16 pt-8 md:pb-24 md:pt-10">
         <div className="container-page">
           <div className="flex flex-wrap items-end justify-between gap-4 border-b-2 border-ink pb-4">
             <h2 className="font-display text-3xl font-extrabold md:text-4xl">{t("ranking.boardTitle")}</h2>
@@ -108,8 +108,8 @@ function LiveTag({ ranking }: { ranking: Ranking | null | "loading" }) {
   if (!ranking || ranking === "loading") return null;
 
   return (
-    <p className="flex items-center gap-2 font-pixel text-[11px] uppercase text-ink-600">
-      <span aria-hidden className="h-2 w-2 animate-blink bg-brand-500" />
+    <p className="flex items-center gap-2 tag-label text-ink-600">
+      <span aria-hidden className="h-2 w-2 bg-brand-500" />
       {t("ranking.live")}
       {ranking.updated && (
         <span className="normal-case text-ink-500">
@@ -165,11 +165,11 @@ function Board({ ranking }: { ranking: Ranking }) {
 
       <dl className="mt-10 grid max-w-xl grid-cols-2 border-2 border-ink bg-paper-50">
         <div className="flex flex-col-reverse border-r-2 border-ink p-4">
-          <dt className="font-pixel text-[10px] uppercase text-ink-500">{t("ranking.total")}</dt>
+          <dt className="field-label">{t("ranking.total")}</dt>
           <dd className="font-mono text-xl font-bold">{amount(ranking.totalCredits)}</dd>
         </div>
         <div className="flex flex-col-reverse p-4">
-          <dt className="font-pixel text-[10px] uppercase text-ink-500">{t("ranking.players")}</dt>
+          <dt className="field-label">{t("ranking.players")}</dt>
           <dd className="font-mono text-xl font-bold">{number.format(ranking.rankedPlayers)}</dd>
         </div>
       </dl>

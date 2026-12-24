@@ -66,7 +66,7 @@ export default function PlayersContent() {
         subtitle={t("players.subtitle")}
       />
 
-      <section className="py-16 md:py-24">
+      <section className="pb-16 pt-8 md:pb-24 md:pt-10">
         <div className="container-page">
           <form
             role="search"
@@ -77,7 +77,7 @@ export default function PlayersContent() {
             className="grid gap-4 border-2 border-ink bg-paper-50 p-4 sm:grid-cols-[minmax(0,1fr)_auto_auto] sm:items-end"
           >
             <label className="flex min-w-0 flex-col gap-1.5">
-              <span className="font-pixel text-[10px] uppercase text-ink-500">{t("players.searchLabel")}</span>
+              <span className="field-label">{t("players.searchLabel")}</span>
               <input
                 type="search"
                 value={query}
@@ -92,7 +92,7 @@ export default function PlayersContent() {
               />
             </label>
             <label className="flex flex-col gap-1.5">
-              <span className="font-pixel text-[10px] uppercase text-ink-500">{t("players.careerLabel")}</span>
+              <span className="field-label">{t("players.careerLabel")}</span>
               <select
                 value={career}
                 onChange={(e) => {
@@ -110,7 +110,7 @@ export default function PlayersContent() {
               </select>
             </label>
             <label className="flex flex-col gap-1.5">
-              <span className="font-pixel text-[10px] uppercase text-ink-500">{t("players.sortLabel")}</span>
+              <span className="field-label">{t("players.sortLabel")}</span>
               <select
                 value={sort}
                 onChange={(e) => setSort(e.target.value as Sort)}
@@ -135,8 +135,8 @@ export default function PlayersContent() {
                 <p className="font-display text-2xl font-extrabold" aria-live="polite">
                   {t(filtered.length === 1 ? "players.countOne" : "players.count", { count: filtered.length })}
                 </p>
-                <p className="flex items-center gap-2 font-pixel text-[11px] uppercase text-ink-600">
-                  <span aria-hidden className={`h-2 w-2 ${list.online > 0 ? "animate-blink bg-brand-500" : "bg-ink/30"}`} />
+                <p className="flex items-center gap-2 tag-label text-ink-600">
+                  <span aria-hidden className={`h-2 w-2 ${list.online > 0 ? "bg-brand-500" : "bg-ink/30"}`} />
                   {t("players.online", { count: list.online })}
                 </p>
               </div>
@@ -192,7 +192,7 @@ function PlayerCard({ player }: { player: PlayerSummary }) {
           <span className="flex items-center gap-1.5 text-xs text-ink-500">
             {player.online ? (
               <>
-                <span aria-hidden className="h-1.5 w-1.5 animate-blink bg-brand-500" />
+                <span aria-hidden className="h-1.5 w-1.5 bg-brand-500" />
                 <span className="font-semibold text-brand-600">{t("players.onlineNow")}</span>
               </>
             ) : (

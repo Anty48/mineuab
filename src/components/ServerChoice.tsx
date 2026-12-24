@@ -32,7 +32,7 @@ export default function ServerChoice() {
   }
 
   return (
-    <div className="mt-10 grid w-full gap-6 text-left sm:grid-cols-2">
+    <div className="mt-10 grid w-full gap-6 text-left text-ink sm:grid-cols-2">
       <Card
         photo={PHOTOS.andanaFerros}
         logo={
@@ -52,7 +52,7 @@ export default function ServerChoice() {
             <span className="flex items-center gap-2">
               <span
                 aria-hidden
-                className={`h-2.5 w-2.5 shrink-0 ${status.online ? "animate-blink bg-brand-500" : "bg-terra-500"}`}
+                className={`h-2.5 w-2.5 shrink-0 ${status.online ? "bg-brand-500" : "bg-terra-500"}`}
               />
               {statusLabel}
               {status.version && ` · Minecraft ${status.version}`}

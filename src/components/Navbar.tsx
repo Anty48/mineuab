@@ -126,7 +126,7 @@ export default function Navbar() {
 
       {/* Enganxada a dalt: la franja d'avís marxa en fer scroll, la barra es queda. */}
       <header className="sticky top-0 z-50 border-b-2 border-ink bg-paper/95 backdrop-blur-sm">
-        <nav className="container-page flex h-16 items-center gap-6">
+        <nav className="container-page flex h-16 items-center gap-3 sm:gap-6">
           {/* La U i la B del logo són l'espai blanc entre els blocs verds: logo-long.png ja porta
               el marc verd que les tanca, així es llegeix sobre qualsevol fons. */}
           <Link
@@ -193,7 +193,7 @@ export default function Navbar() {
               {NAV_LINKS.map((l) =>
                 "children" in l ? (
                   <div key={l.key} className="border-b border-ink/15 py-3">
-                    <p className="font-pixel text-[10px] uppercase text-ink-500">{t(l.key)}</p>
+                    <p className="field-label">{t(l.key)}</p>
                     <div className="mt-1 flex flex-col">
                       {l.children.map((c) => (
                         <Link
@@ -229,7 +229,7 @@ export default function Navbar() {
                 className="mt-4 flex items-center justify-between gap-4 border-2 border-ink bg-paper-50 px-4 py-3 text-left"
               >
                 <span>
-                  <span className="block font-pixel text-[10px] uppercase text-ink-500">
+                  <span className="block field-label">
                     {t("server.ipLabel")}
                   </span>
                   <span className="block font-mono font-semibold text-brand-600">

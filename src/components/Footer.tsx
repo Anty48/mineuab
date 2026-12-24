@@ -7,7 +7,7 @@ import { SERVER_ADDRESS, SITE_LINKS, SOCIAL_LINKS } from "@/lib/links";
 import { useCopyToClipboard } from "@/lib/useCopyToClipboard";
 import { CheckIcon, CopyIcon } from "./icons";
 
-const headingClass = "mb-4 font-pixel text-[11px] uppercase text-brand-300";
+const headingClass = "mb-4 tag-label text-brand-300";
 const linkClass = "text-sm text-paper/75 transition-colors hover:text-white hover:underline";
 
 export default function Footer() {
